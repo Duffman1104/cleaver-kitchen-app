@@ -1,0 +1,85 @@
+// L10N-ES plural keys. Columns: key, lang, one, other — for strings with one
+// number. For strings with more arguments: key, lang, value (with a
+// %1$#@name@ placeholder; other arguments positional, e.g. %2$@), name,
+// argNum, one, other — one/other use %arg for the number.
+// English gets the same variations so "1 items" never shows.
+%lld items from this recipe.	en	%lld item from this recipe.	%lld items from this recipe.
+%lld items from this recipe.	es	%lld artículo de esta receta.	%lld artículos de esta receta.
+%lld items from recipes.	en	%lld item from recipes.	%lld items from recipes.
+%lld items from recipes.	es	%lld artículo de recetas.	%lld artículos de recetas.
+%lld items you added yourself or put in a store will stay unless you remove all.	en	%lld item you added yourself or put in a store will stay unless you remove all.	%lld items you added yourself or put in a store will stay unless you remove all.
+%lld items you added yourself or put in a store will stay unless you remove all.	es	%lld artículo que agregaste tú o pusiste en una tienda se quedará, a menos que quites todo.	%lld artículos que agregaste tú o pusiste en una tienda se quedarán, a menos que quites todo.
+%lld items also needed by another recipe will stay either way.	en	%lld item also needed by another recipe will stay either way.	%lld items also needed by another recipe will stay either way.
+%lld items also needed by another recipe will stay either way.	es	%lld artículo que también necesita otra receta se quedará de todos modos.	%lld artículos que también necesitan otras recetas se quedarán de todos modos.
+Add %lld more main dishes and a few sides for more variety.	en	Add %lld more main dish and a few sides for more variety.	Add %lld more main dishes and a few sides for more variety.
+Add %lld more main dishes and a few sides for more variety.	es	Agrega %lld plato fuerte más y algunas guarniciones para tener más variedad.	Agrega %lld platos fuertes más y algunas guarniciones para tener más variedad.
+Add %lld more main dishes so your week doesn't repeat.	en	Add %lld more main dish so your week doesn't repeat.	Add %lld more main dishes so your week doesn't repeat.
+Add %lld more main dishes so your week doesn't repeat.	es	Agrega %lld plato fuerte más para que tu semana no se repita.	Agrega %lld platos fuertes más para que tu semana no se repita.
+%lld servings	en	%lld serving	%lld servings
+%lld servings	es	%lld porción	%lld porciones
+%lld recipes not categorized	en	%lld recipe not categorized	%lld recipes not categorized
+%lld recipes not categorized	es	%lld receta sin categoría	%lld recetas sin categoría
+Tagged %lld recipes.	en	Tagged %lld recipe.	Tagged %lld recipes.
+Tagged %lld recipes.	es	Se etiquetó %lld receta.	Se etiquetaron %lld recetas.
+Cooked %lld times	en	Cooked %lld time	Cooked %lld times
+Cooked %lld times	es	Cocinada %lld vez	Cocinada %lld veces
+Added %lld items to your shopping list	en	Added %lld item to your shopping list	Added %lld items to your shopping list
+Added %lld items to your shopping list	es	Se agregó %lld artículo a tu lista de compras	Se agregaron %lld artículos a tu lista de compras
+%lld days	en	%lld day	%lld days
+%lld days	es	%lld día	%lld días
+%lld weeks	en	%lld week	%lld weeks
+%lld weeks	es	%lld semana	%lld semanas
+%lld months	en	%lld month	%lld months
+%lld months	es	%lld mes	%lld meses
+%lld years	en	%lld year	%lld years
+%lld years	es	%lld año	%lld años
+%lld-day free trial	en	%lld-day free trial	%lld-day free trial
+%lld-day free trial	es	Prueba gratuita de %lld día	Prueba gratuita de %lld días
+%lld-month free trial	en	%lld-month free trial	%lld-month free trial
+%lld-month free trial	es	Prueba gratuita de %lld mes	Prueba gratuita de %lld meses
+%lld-year free trial	en	%lld-year free trial	%lld-year free trial
+%lld-year free trial	es	Prueba gratuita de %lld año	Prueba gratuita de %lld años
+Start %lld-Day Free Trial	en	Start %lld-Day Free Trial	Start %lld-Day Free Trial
+Start %lld-Day Free Trial	es	Empezar prueba gratuita de %lld día	Empezar prueba gratuita de %lld días
+Start %lld-Month Free Trial	en	Start %lld-Month Free Trial	Start %lld-Month Free Trial
+Start %lld-Month Free Trial	es	Empezar prueba gratuita de %lld mes	Empezar prueba gratuita de %lld meses
+Start %lld-Year Free Trial	en	Start %lld-Year Free Trial	Start %lld-Year Free Trial
+Start %lld-Year Free Trial	es	Empezar prueba gratuita de %lld año	Empezar prueba gratuita de %lld años
+Restored %lld recipes.	en	Restored %lld recipe.	Restored %lld recipes.
+Restored %lld recipes.	es	Se restauró %lld receta.	Se restauraron %lld recetas.
+Skipped %lld already in your library.	en	Skipped %lld already in your library.	Skipped %lld already in your library.
+Skipped %lld already in your library.	es	Se omitió %lld que ya estaba en tu biblioteca.	Se omitieron %lld que ya estaban en tu biblioteca.
+Shared with %lld others	en	Shared with %lld other	Shared with %lld others
+Shared with %lld others	es	Compartida con %lld persona más	Compartida con %lld personas más
+This removes the %lld items you've checked off. Unchecked items stay on your list.	en	This removes the %lld item you've checked off. Unchecked items stay on your list.	This removes the %lld items you've checked off. Unchecked items stay on your list.
+This removes the %lld items you've checked off. Unchecked items stay on your list.	es	Esto quita el artículo marcado (%lld). Los artículos sin marcar se quedan en tu lista.	Esto quita los %lld artículos marcados. Los artículos sin marcar se quedan en tu lista.
+This removes all %lld items from your shopping list, including anything you've already checked off. This can't be undone.	en	This removes the %lld item from your shopping list, including anything you've already checked off. This can't be undone.	This removes all %lld items from your shopping list, including anything you've already checked off. This can't be undone.
+This removes all %lld items from your shopping list, including anything you've already checked off. This can't be undone.	es	Esto quita el único artículo (%lld) de tu lista de compras, aunque ya esté marcado. No se puede deshacer.	Esto quita los %lld artículos de tu lista de compras, incluidos los que ya marcaste. No se puede deshacer.
+Build Timeline (%lld dishes)	en	Build Timeline (%lld dish)	Build Timeline (%lld dishes)
+Build Timeline (%lld dishes)	es	Armar línea de tiempo (%lld plato)	Armar línea de tiempo (%lld platos)
+%lld steps	en	%lld step	%lld steps
+%lld steps	es	%lld paso	%lld pasos
+%lld dishes planned	en	%lld dish planned	%lld dishes planned
+%lld dishes planned	es	%lld plato planeado	%lld platos planeados
+Plan %lld Days	en	Plan %lld Day	Plan %lld Days
+Plan %lld Days	es	Planear %lld día	Planear %lld días
+Planned %lld days	en	Planned %lld day	Planned %lld days
+Planned %lld days	es	Se planeó %lld día	Se planearon %lld días
+%@, %lld recipes	en	%1$@, %2$#@recipes@	recipes	2	%arg recipe	%arg recipes
+%@, %lld recipes	es	%1$@, %2$#@recipes@	recipes	2	%arg receta	%arg recetas
+%lld-day free trial, then %@ per year. Cancel anytime.	en	%1$#@trial@, then %2$@ per year. Cancel anytime.	trial	1	%arg-day free trial	%arg-day free trial
+%lld-day free trial, then %@ per year. Cancel anytime.	es	Prueba gratuita de %1$#@trial@ y luego %2$@ al año. Cancela cuando quieras.	trial	1	%arg día	%arg días
+%lld-month free trial, then %@ per year. Cancel anytime.	en	%1$#@trial@, then %2$@ per year. Cancel anytime.	trial	1	%arg-month free trial	%arg-month free trial
+%lld-month free trial, then %@ per year. Cancel anytime.	es	Prueba gratuita de %1$#@trial@ y luego %2$@ al año. Cancela cuando quieras.	trial	1	%arg mes	%arg meses
+%lld-year free trial, then %@ per year. Cancel anytime.	en	%1$#@trial@, then %2$@ per year. Cancel anytime.	trial	1	%arg-year free trial	%arg-year free trial
+%lld-year free trial, then %@ per year. Cancel anytime.	es	Prueba gratuita de %1$#@trial@ y luego %2$@ al año. Cancela cuando quieras.	trial	1	%arg año	%arg años
+%lld more weren't restored because the free plan holds %lld recipes — upgrade to Cleaver Kitchen Pro to restore them all.	en	%1$#@left@ because the free plan holds %2$lld recipes — upgrade to Cleaver Kitchen Pro to restore them all.	left	1	%arg more wasn't restored	%arg more weren't restored
+%lld more weren't restored because the free plan holds %lld recipes — upgrade to Cleaver Kitchen Pro to restore them all.	es	%1$#@left@ porque el plan gratis admite %2$lld recetas. Pásate a Cleaver Kitchen Pro para restaurarlas todas.	left	1	%arg receta más no se restauró	%arg recetas más no se restauraron
+You have %lld items on your shopping list: %@.	en	You have %1$#@items@ on your shopping list: %2$@.	items	1	%arg item	%arg items
+You have %lld items on your shopping list: %@.	es	Tienes %1$#@items@ en tu lista de compras: %2$@.	items	1	%arg artículo	%arg artículos
+%lld recipes	en	%lld recipe	%lld recipes
+%lld recipes	es	%lld receta	%lld recetas
+%lld recipes have this tag.	en	%lld recipe has this tag.	%lld recipes have this tag.
+%lld recipes have this tag.	es	%lld receta tiene esta etiqueta.	%lld recetas tienen esta etiqueta.
+Auto tags you hid on %lld recipes will show again.	en	Auto tags you hid on %lld recipe will show again.	Auto tags you hid on %lld recipes will show again.
+Auto tags you hid on %lld recipes will show again.	es	Las etiquetas automáticas que ocultaste en %lld receta se volverán a mostrar.	Las etiquetas automáticas que ocultaste en %lld recetas se volverán a mostrar.

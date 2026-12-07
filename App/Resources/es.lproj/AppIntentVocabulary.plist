@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>IntentPhrases</key>
+	<array>
+		<dict>
+			<key>IntentExamples</key>
+			<array>
+				<string>Agrega leche a mi lista de compras en Cleaver</string>
+				<string>Agrega huevos a mi lista de Cleaver</string>
+			</array>
+			<key>IntentName</key>
+			<string>INAddTasksIntent</string>
+		</dict>
+		<dict>
+			<key>IntentExamples</key>
+			<array>
+				<string>Quita los huevos de mi lista de Cleaver</string>
+				<string>Borra la leche de mi lista de compras en Cleaver</string>
+			</array>
+			<key>IntentName</key>
+			<string>INDeleteTasksIntent</string>
+		</dict>
+		<dict>
+			<key>IntentExamples</key>
+			<array>
+				<string>Qué hay en mi lista de Cleaver</string>
+				<string>Muestra mi lista de compras en Cleaver</string>
+			</array>
+			<key>IntentName</key>
+			<string>INSearchForNotebookItemsIntent</string>
+		</dict>
+		<dict>
+			<key>IntentExamples</key>
+			<array>
+				<string>Crea una lista de compras en Cleaver</string>
+			</array>
+			<key>IntentName</key>
+			<string>INCreateTaskListIntent</string>
+		</dict>
+		<dict>
+			<key>IntentExamples</key>
+			<array>
+				<string>Marca la leche como comprada en mi lista de Cleaver</string>
+				<string>Tacha los huevos en Cleaver</string>
+			</array>
+			<key>IntentName</key>
+			<string>INSetTaskAttributeIntent</string>
+		</dict>
+	</array>
+</dict>
+</plist>

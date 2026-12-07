@@ -1,0 +1,31 @@
+.DS_Store
+.build/
+.swiftpm/
+xcuserdata/
+*.xcuserstate
+DerivedData/
+Cleaver.xcodeproj/
+Generated/
+
+.derivedData/
+.derivedData-signing/
+.derivedData-device/
+
+# Added for GitHub import: never commit signing material, builds, or logs
+.derivedData*/
+*.xcarchive
+*.ipa
+*.dSYM*
+*.p12
+*.p8
+*.pem
+*.key
+*.cer
+*.mobileprovision
+*.provisionprofile
+AuthKey_*
+*.log
+.env*
+
+# L10N-ES tooling
+__pycache__/

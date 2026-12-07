@@ -1,0 +1,293 @@
+name: Cleaver
+options:
+  bundleIdPrefix: com.bradwikholm
+  deploymentTarget:
+    iOS: "17.0"
+  createIntermediateGroups: true
+  # L10N-ES: English is the source language; Spanish (es) comes from the
+  # String Catalogs (*.xcstrings) and App/Resources/es.lproj, which XcodeGen
+  # reads to add "es" to knownRegions.
+  developmentLanguage: en
+
+settings:
+  base:
+    ALWAYS_SEARCH_USER_PATHS: NO
+    SWIFT_VERSION: 6.0
+    MARKETING_VERSION: "2.6.0"
+    CURRENT_PROJECT_VERSION: 38
+    IPHONEOS_DEPLOYMENT_TARGET: 17.0
+    TARGETED_DEVICE_FAMILY: "1,2" # universal since 2.2.0 (native iPad layouts)
+    # Explicit rather than relying on Xcode's implicit default: the
+    # xcodegen version now on this machine doesn't emit one on its own,
+    # which left every target's PRODUCT_NAME empty and made the app and
+    # both extensions collide on the same blank output path.
+    PRODUCT_NAME: "$(TARGET_NAME)"
+    # Same story — xcodegen isn't emitting Xcode's usual Debug-config
+    # default of YES here, so a plain `xcodebuild build` was building both
+    # arm64 and x86_64 simulator slices; Core's SwiftPM build only produced
+    # an arm64 .swiftmodule, so the x86_64 half failed to link against it.
+    ONLY_ACTIVE_ARCH: YES
+    # Required so Simulator/device builds actually embed the
+    # application-groups entitlement. Without a team, codesign produces an
+    # empty entitlements dict, containerURL(forSecurityApplicationGroupIdentifier:)
+    # returns nil, and SharedModelContainer used to fatalError at launch.
+    DEVELOPMENT_TEAM: 6GB2G5FZBK
+    CODE_SIGN_STYLE: Automatic
+    # L10N-ES: String Catalogs (Localizable, InfoPlist, AppShortcuts).
+    LOCALIZATION_PREFERS_STRING_CATALOGS: YES
+    SWIFT_EMIT_LOC_STRINGS: YES
+  # DUO_SDK turns on iPhone Duo hinge / ArrangementView code (Cooking Mode
+  # laptop, flat and closed layouts). Those APIs only exist in the iOS 27.1+
+  # SDK, so the flag is SDK-conditional: Xcode 27.1+ builds (Debug AND
+  # Release) get it; Xcode 27.0 builds still compile, without Duo layouts.
+  # Same-level conditional values replace the plain one, so each variant
+  # repeats DEBUG explicitly.
+  # (Xcode build-setting conditions only support simple * globs, hence the list.)
+  configs:
+    Debug:
+      SWIFT_ACTIVE_COMPILATION_CONDITIONS: DEBUG
+      "SWIFT_ACTIVE_COMPILATION_CONDITIONS[sdk=iphoneos27.1*]": DEBUG DUO_SDK
+      "SWIFT_ACTIVE_COMPILATION_CONDITIONS[sdk=iphoneos27.2*]": DEBUG DUO_SDK
+      "SWIFT_ACTIVE_COMPILATION_CONDITIONS[sdk=iphoneos27.3*]": DEBUG DUO_SDK
+      "SWIFT_ACTIVE_COMPILATION_CONDITIONS[sdk=iphoneos27.4*]": DEBUG DUO_SDK
+      "SWIFT_ACTIVE_COMPILATION_CONDITIONS[sdk=iphoneos27.5*]": DEBUG DUO_SDK
+      "SWIFT_ACTIVE_COMPILATION_CONDITIONS[sdk=iphoneos27.6*]": DEBUG DUO_SDK
+      "SWIFT_ACTIVE_COMPILATION_CONDITIONS[sdk=iphoneos27.7*]": DEBUG DUO_SDK
+      "SWIFT_ACTIVE_COMPILATION_CONDITIONS[sdk=iphoneos27.8*]": DEBUG DUO_SDK
+      "SWIFT_ACTIVE_COMPILATION_CONDITIONS[sdk=iphoneos27.9*]": DEBUG DUO_SDK
+      "SWIFT_ACTIVE_COMPILATION_CONDITIONS[sdk=iphoneos28*]": DEBUG DUO_SDK
+      "SWIFT_ACTIVE_COMPILATION_CONDITIONS[sdk=iphoneos29*]": DEBUG DUO_SDK
+      "SWIFT_ACTIVE_COMPILATION_CONDITIONS[sdk=iphonesimulator27.1*]": DEBUG DUO_SDK
+      "SWIFT_ACTIVE_COMPILATION_CONDITIONS[sdk=iphonesimulator27.2*]": DEBUG DUO_SDK
+      "SWIFT_ACTIVE_COMPILATION_CONDITIONS[sdk=iphonesimulator27.3*]": DEBUG DUO_SDK
+      "SWIFT_ACTIVE_COMPILATION_CONDITIONS[sdk=iphonesimulator27.4*]": DEBUG DUO_SDK
+      "SWIFT_ACTIVE_COMPILATION_CONDITIONS[sdk=iphonesimulator27.5*]": DEBUG DUO_SDK
+      "SWIFT_ACTIVE_COMPILATION_CONDITIONS[sdk=iphonesimulator27.6*]": DEBUG DUO_SDK
+      "SWIFT_ACTIVE_COMPILATION_CONDITIONS[sdk=iphonesimulator27.7*]": DEBUG DUO_SDK
+      "SWIFT_ACTIVE_COMPILATION_CONDITIONS[sdk=iphonesimulator27.8*]": DEBUG DUO_SDK
+      "SWIFT_ACTIVE_COMPILATION_CONDITIONS[sdk=iphonesimulator27.9*]": DEBUG DUO_SDK
+      "SWIFT_ACTIVE_COMPILATION_CONDITIONS[sdk=iphonesimulator28*]": DEBUG DUO_SDK
+      "SWIFT_ACTIVE_COMPILATION_CONDITIONS[sdk=iphonesimulator29*]": DEBUG DUO_SDK
+    Release:
+      SWIFT_ACTIVE_COMPILATION_CONDITIONS: ""
+      "SWIFT_ACTIVE_COMPILATION_CONDITIONS[sdk=iphoneos27.1*]": DUO_SDK
+      "SWIFT_ACTIVE_COMPILATION_CONDITIONS[sdk=iphoneos27.2*]": DUO_SDK
+      "SWIFT_ACTIVE_COMPILATION_CONDITIONS[sdk=iphoneos27.3*]": DUO_SDK
+      "SWIFT_ACTIVE_COMPILATION_CONDITIONS[sdk=iphoneos27.4*]": DUO_SDK
+      "SWIFT_ACTIVE_COMPILATION_CONDITIONS[sdk=iphoneos27.5*]": DUO_SDK
+      "SWIFT_ACTIVE_COMPILATION_CONDITIONS[sdk=iphoneos27.6*]": DUO_SDK
+      "SWIFT_ACTIVE_COMPILATION_CONDITIONS[sdk=iphoneos27.7*]": DUO_SDK
+      "SWIFT_ACTIVE_COMPILATION_CONDITIONS[sdk=iphoneos27.8*]": DUO_SDK
+      "SWIFT_ACTIVE_COMPILATION_CONDITIONS[sdk=iphoneos27.9*]": DUO_SDK
+      "SWIFT_ACTIVE_COMPILATION_CONDITIONS[sdk=iphoneos28*]": DUO_SDK
+      "SWIFT_ACTIVE_COMPILATION_CONDITIONS[sdk=iphoneos29*]": DUO_SDK
+      "SWIFT_ACTIVE_COMPILATION_CONDITIONS[sdk=iphonesimulator27.1*]": DUO_SDK
+      "SWIFT_ACTIVE_COMPILATION_CONDITIONS[sdk=iphonesimulator27.2*]": DUO_SDK
+      "SWIFT_ACTIVE_COMPILATION_CONDITIONS[sdk=iphonesimulator27.3*]": DUO_SDK
+      "SWIFT_ACTIVE_COMPILATION_CONDITIONS[sdk=iphonesimulator27.4*]": DUO_SDK
+      "SWIFT_ACTIVE_COMPILATION_CONDITIONS[sdk=iphonesimulator27.5*]": DUO_SDK
+      "SWIFT_ACTIVE_COMPILATION_CONDITIONS[sdk=iphonesimulator27.6*]": DUO_SDK
+      "SWIFT_ACTIVE_COMPILATION_CONDITIONS[sdk=iphonesimulator27.7*]": DUO_SDK
+      "SWIFT_ACTIVE_COMPILATION_CONDITIONS[sdk=iphonesimulator27.8*]": DUO_SDK
+      "SWIFT_ACTIVE_COMPILATION_CONDITIONS[sdk=iphonesimulator27.9*]": DUO_SDK
+      "SWIFT_ACTIVE_COMPILATION_CONDITIONS[sdk=iphonesimulator28*]": DUO_SDK
+      "SWIFT_ACTIVE_COMPILATION_CONDITIONS[sdk=iphonesimulator29*]": DUO_SDK
+
+packages:
+  Core:
+    path: Core
+
+targets:
+  Cleaver:
+    type: application
+    platform: iOS
+    sources:
+      - path: App/Sources/App
+      - path: Shared
+      - path: App/Resources
+    # Release archives must not ship the Debug-only screenshot photos (their
+    # origin isn't documented); the sample dinner uses its own generated
+    # illustrations in App/Resources/SampleDinner. Script sandboxing is off so
+    # the phase may delete from the built bundle; it runs before code signing.
+    postBuildScripts:
+      - name: Strip Debug-only screenshot photos from Release
+        basedOnDependencyAnalysis: false
+        script: |
+          if [ "${CONFIGURATION}" = "Release" ]; then
+            for f in apple pasta potatoes salad salmon soup; do
+              rm -f "${TARGET_BUILD_DIR}/${UNLOCALIZED_RESOURCES_FOLDER_PATH}/${f}.jpg"
+            done
+          fi
+    dependencies:
+      - package: Core
+        product: Core
+      - target: CleaverShareExtension
+        embed: true
+      - target: CleaverTimerWidgetExtension
+        embed: true
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.bradwikholm.cleaver
+        ENABLE_USER_SCRIPT_SANDBOXING: NO
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME: AccentColor
+    info:
+      path: Generated/Cleaver-Info.plist
+      properties:
+        CFBundleShortVersionString: "$(MARKETING_VERSION)"
+        CFBundleVersion: "$(CURRENT_PROJECT_VERSION)"
+        CFBundleDisplayName: Cleaver Kitchen
+        ITSAppUsesNonExemptEncryption: false
+        # 2.5.0 Siri: let "Cleaver" (not just "Cleaver Kitchen") match App Shortcut phrases.
+        NSSiriUsageDescription: Siri adds items to your Cleaver Kitchen shopping list and reads it back when you ask.
+        INIntentsSupported:
+          - INAddTasksIntent
+          - INSearchForNotebookItemsIntent
+          - INCreateTaskListIntent
+          - INSetTaskAttributeIntent
+          - INDeleteTasksIntent
+        INAlternativeAppNames:
+          - INAlternativeAppName: Cleaver
+          - INAlternativeAppName: CK
+        UILaunchScreen: {}
+        NSSupportsLiveActivities: true
+        UISupportedInterfaceOrientations:
+          - UIInterfaceOrientationPortrait
+          - UIInterfaceOrientationLandscapeLeft
+          - UIInterfaceOrientationLandscapeRight
+        # iPad: every orientation, and no UIRequiresFullScreen, so Split
+        # View, Slide Over and Stage Manager resizable windows all work.
+        UISupportedInterfaceOrientations~ipad:
+          - UIInterfaceOrientationPortrait
+          - UIInterfaceOrientationPortraitUpsideDown
+          - UIInterfaceOrientationLandscapeLeft
+          - UIInterfaceOrientationLandscapeRight
+        # iCloud sync: CloudKit pushes wake the app to pull changes.
+        UIBackgroundModes:
+          - remote-notification
+        # 3.12: accept iCloud share invitations for the shared shopping list.
+        CKSharingSupported: true
+        NSSpeechRecognitionUsageDescription: "Cleaver Kitchen uses speech recognition for hands-free cooking mode controls like “next” and “start timer.”"
+        NSMicrophoneUsageDescription: "Cleaver Kitchen uses the microphone for hands-free cooking mode voice controls."
+        NSCameraUsageDescription: "Cleaver Kitchen uses the camera to import recipes from cookbook pages and handwritten cards."
+        NSPhotoLibraryUsageDescription: "Cleaver Kitchen imports recipes from photos you choose from your library."
+        CFBundleURLTypes:
+          - CFBundleURLName: com.bradwikholm.cleaver.share
+            CFBundleURLSchemes:
+              - cleaver
+    # App Groups: shares the SwiftData store + a small slice of UserDefaults
+    # with the widget and share extension.
+    # iCloud (2.2.0): the app (only) mirrors that store to the user's private
+    # CloudKit database (SharedModelContainer.cloudKitContainerID). The
+    # extensions open the same file local-only and carry no iCloud
+    # entitlement. aps-environment is rewritten to production on export.
+    entitlements:
+      path: Generated/Cleaver.entitlements
+      properties:
+        com.apple.security.application-groups:
+          - group.com.bradwikholm.cleaver
+        com.apple.developer.icloud-services:
+          - CloudKit
+        com.apple.developer.icloud-container-identifiers:
+          - iCloud.com.bradwikholm.cleaver
+        # 2.4.0: timer-done alerts are Time Sensitive (Fix & Polish 2.1).
+        com.apple.developer.usernotifications.time-sensitive: true
+        # 2.5.0: SiriKit Lists (one-sentence "add milk to my Cleaver list").
+        com.apple.developer.siri: true
+        aps-environment: development
+
+  CleaverShareExtension:
+    type: app-extension
+    platform: iOS
+    sources:
+      - path: ShareExtension/Sources
+      - path: ShareExtension/Resources
+    dependencies:
+      - package: Core
+        product: Core
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.bradwikholm.cleaver.ShareExtension
+        SKIP_INSTALL: true
+    info:
+      path: Generated/ShareExtension-Info.plist
+      properties:
+        CFBundleShortVersionString: "$(MARKETING_VERSION)"
+        CFBundleVersion: "$(CURRENT_PROJECT_VERSION)"
+        CFBundleDisplayName: Cleaver Kitchen
+        NSExtension:
+          NSExtensionPointIdentifier: com.apple.share-services
+          NSExtensionPrincipalClass: $(PRODUCT_MODULE_NAME).ShareViewController
+          NSExtensionAttributes:
+            NSExtensionActivationRule:
+              NSExtensionActivationSupportsWebURLWithMaxCount: 1
+              NSExtensionActivationSupportsText: true
+    # Needed so the extension can hand a shared URL off to the main app via
+    # `SharedImportRequestStorage` (App Group UserDefaults) — see
+    # `ShareViewController`'s `openMainApp(withImportURL:)`.
+    entitlements:
+      path: Generated/ShareExtension.entitlements
+      properties:
+        com.apple.security.application-groups:
+          - group.com.bradwikholm.cleaver
+
+  CleaverTimerWidgetExtension:
+    type: app-extension
+    platform: iOS
+    sources:
+      - path: TimerWidget/Sources
+      - path: TimerWidget/Resources
+      - path: Shared
+    dependencies:
+      - package: Core
+        product: Core
+        embed: false
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.bradwikholm.cleaver.TimerWidget
+        SKIP_INSTALL: true
+    info:
+      path: Generated/TimerWidget-Info.plist
+      properties:
+        CFBundleShortVersionString: "$(MARKETING_VERSION)"
+        CFBundleVersion: "$(CURRENT_PROJECT_VERSION)"
+        CFBundleDisplayName: Cleaver Kitchen Timers
+        NSExtension:
+          NSExtensionPointIdentifier: com.apple.widgetkit-extension
+    entitlements:
+      path: Generated/TimerWidget.entitlements
+      properties:
+        com.apple.security.application-groups:
+          - group.com.bradwikholm.cleaver
+
+
+  CleaverUITests:
+    type: bundle.ui-testing
+    platform: iOS
+    sources:
+      - path: UITests
+    dependencies:
+      - target: Cleaver
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.bradwikholm.cleaver.UITests
+        TEST_TARGET_NAME: Cleaver
+        GENERATE_INFOPLIST_FILE: YES
+
+schemes:
+  Cleaver:
+    build:
+      targets:
+        Cleaver: all
+        CleaverUITests: [test]
+    run:
+      config: Debug
+      storeKitConfiguration: Cleaver.storekit
+    test:
+      config: Debug
+      targets:
+        - CleaverUITests
+    # Core's own tests run via `swift test` in Core/, or Xcode's
+    # auto-generated scheme for the local Core package (Product > Test with
+    # the Core package selected) — not listed here since it's a package
+    # product, not an Xcode target.

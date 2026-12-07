@@ -1,0 +1,222 @@
+{
+  "sourceLanguage" : "en",
+  "strings" : {
+    "What's for dinner in ${applicationName}" : {
+      "localizations" : {
+        "es" : {
+          "stringSet" : {
+            "state" : "translated",
+            "values" : [
+              "Qué hay de cenar en ${applicationName}"
+            ]
+          }
+        }
+      }
+    },
+    "Ask ${applicationName} what's for dinner" : {
+      "localizations" : {
+        "es" : {
+          "stringSet" : {
+            "state" : "translated",
+            "values" : [
+              "Pregúntale a ${applicationName} qué hay de cenar"
+            ]
+          }
+        }
+      }
+    },
+    "Start cooking ${recipe} with ${applicationName}" : {
+      "localizations" : {
+        "es" : {
+          "stringSet" : {
+            "state" : "translated",
+            "values" : [
+              "Empezar a cocinar ${recipe} con ${applicationName}"
+            ]
+          }
+        }
+      }
+    },
+    "Cook ${recipe} in ${applicationName}" : {
+      "localizations" : {
+        "es" : {
+          "stringSet" : {
+            "state" : "translated",
+            "values" : [
+              "Cocinar ${recipe} en ${applicationName}"
+            ]
+          }
+        }
+      }
+    },
+    "Add ${item} to my ${applicationName} list" : {
+      "localizations" : {
+        "es" : {
+          "stringSet" : {
+            "state" : "translated",
+            "values" : [
+              "Agrega ${item} a mi lista de ${applicationName}"
+            ]
+          }
+        }
+      }
+    },
+    "Add ${item} to my shopping list in ${applicationName}" : {
+      "localizations" : {
+        "es" : {
+          "stringSet" : {
+            "state" : "translated",
+            "values" : [
+              "Agrega ${item} a mi lista de compras en ${applicationName}"
+            ]
+          }
+        }
+      }
+    },
+    "Add to my ${applicationName} list" : {
+      "localizations" : {
+        "es" : {
+          "stringSet" : {
+            "state" : "translated",
+            "values" : [
+              "Agregar a mi lista de ${applicationName}"
+            ]
+          }
+        }
+      }
+    },
+    "Add to my shopping list in ${applicationName}" : {
+      "localizations" : {
+        "es" : {
+          "stringSet" : {
+            "state" : "translated",
+            "values" : [
+              "Agregar a mi lista de compras en ${applicationName}"
+            ]
+          }
+        }
+      }
+    },
+    "Add to the ${applicationName} shopping list" : {
+      "localizations" : {
+        "es" : {
+          "stringSet" : {
+            "state" : "translated",
+            "values" : [
+              "Agregar a la lista de compras de ${applicationName}"
+            ]
+          }
+        }
+      }
+    },
+    "${applicationName} add to list" : {
+      "localizations" : {
+        "es" : {
+          "stringSet" : {
+            "state" : "translated",
+            "values" : [
+              "${applicationName} agregar a la lista"
+            ]
+          }
+        }
+      }
+    },
+    "What's on my ${applicationName} list" : {
+      "localizations" : {
+        "es" : {
+          "stringSet" : {
+            "state" : "translated",
+            "values" : [
+              "Qué hay en mi lista de ${applicationName}"
+            ]
+          }
+        }
+      }
+    },
+    "Read my ${applicationName} shopping list" : {
+      "localizations" : {
+        "es" : {
+          "stringSet" : {
+            "state" : "translated",
+            "values" : [
+              "Lee mi lista de compras de ${applicationName}"
+            ]
+          }
+        }
+      }
+    },
+    "What's on my shopping list in ${applicationName}" : {
+      "localizations" : {
+        "es" : {
+          "stringSet" : {
+            "state" : "translated",
+            "values" : [
+              "Qué hay en mi lista de compras en ${applicationName}"
+            ]
+          }
+        }
+      }
+    },
+    "Remove ${item} from my ${applicationName} list" : {
+      "localizations" : {
+        "es" : {
+          "stringSet" : {
+            "state" : "translated",
+            "values" : [
+              "Quita ${item} de mi lista de ${applicationName}"
+            ]
+          }
+        }
+      }
+    },
+    "Check off ${item} in ${applicationName}" : {
+      "localizations" : {
+        "es" : {
+          "stringSet" : {
+            "state" : "translated",
+            "values" : [
+              "Marca ${item} en ${applicationName}"
+            ]
+          }
+        }
+      }
+    },
+    "Remove from my ${applicationName} list" : {
+      "localizations" : {
+        "es" : {
+          "stringSet" : {
+            "state" : "translated",
+            "values" : [
+              "Quitar de mi lista de ${applicationName}"
+            ]
+          }
+        }
+      }
+    },
+    "Remove items from my shopping list in ${applicationName}" : {
+      "localizations" : {
+        "es" : {
+          "stringSet" : {
+            "state" : "translated",
+            "values" : [
+              "Quitar artículos de mi lista de compras en ${applicationName}"
+            ]
+          }
+        }
+      }
+    },
+    "${applicationName} remove from list" : {
+      "localizations" : {
+        "es" : {
+          "stringSet" : {
+            "state" : "translated",
+            "values" : [
+              "${applicationName} quitar de la lista"
+            ]
+          }
+        }
+      }
+    }
+  },
+  "version" : "1.0"
+}

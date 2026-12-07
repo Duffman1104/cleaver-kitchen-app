@@ -1,0 +1,372 @@
+{
+  "sourceLanguage" : "en",
+  "strings" : {
+    "+%lld more" : {
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "+%lld más"
+          }
+        }
+      }
+    },
+    "Active" : {
+      "comment" : "Cook Together step kind: needs the cook's hands",
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Activo"
+          }
+        }
+      }
+    },
+    "Appetizer" : {
+      "comment" : "Recipe course",
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Entrada"
+          }
+        }
+      }
+    },
+    "Bakery" : {
+      "comment" : "Grocery aisle",
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Panadería"
+          }
+        }
+      }
+    },
+    "Baking" : {
+      "comment" : "Grocery aisle",
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Repostería"
+          }
+        }
+      }
+    },
+    "Beverages" : {
+      "comment" : "Grocery aisle",
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bebidas"
+          }
+        }
+      }
+    },
+    "Cleaver Kitchen" : {
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Cleaver Kitchen"
+          }
+        }
+      }
+    },
+    "Cleaver Kitchen Timer" : {
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Temporizador de Cleaver Kitchen"
+          }
+        }
+      }
+    },
+    "Condiments" : {
+      "comment" : "Grocery aisle",
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Condimentos"
+          }
+        }
+      }
+    },
+    "Dairy" : {
+      "comment" : "Grocery aisle",
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Lácteos"
+          }
+        }
+      }
+    },
+    "Deli" : {
+      "comment" : "Grocery aisle",
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Salchichonería"
+          }
+        }
+      }
+    },
+    "Dessert" : {
+      "comment" : "Recipe course",
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Postre"
+          }
+        }
+      }
+    },
+    "Done" : {
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Listo"
+          }
+        }
+      }
+    },
+    "Frozen" : {
+      "comment" : "Grocery aisle",
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Congelados"
+          }
+        }
+      }
+    },
+    "Household" : {
+      "comment" : "Grocery aisle",
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hogar"
+          }
+        }
+      }
+    },
+    "International" : {
+      "comment" : "Grocery aisle",
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Internacional"
+          }
+        }
+      }
+    },
+    "Main" : {
+      "comment" : "Recipe course",
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Plato fuerte"
+          }
+        }
+      }
+    },
+    "Meat & Seafood" : {
+      "comment" : "Grocery aisle",
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Carnes y mariscos"
+          }
+        }
+      }
+    },
+    "Nothing planned yet" : {
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Aún no hay nada planeado"
+          }
+        }
+      }
+    },
+    "Other" : {
+      "comment" : "Recipe course or grocery aisle: anything else",
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Otros"
+          }
+        }
+      }
+    },
+    "Pantry" : {
+      "comment" : "Grocery aisle",
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Despensa"
+          }
+        }
+      }
+    },
+    "Passive" : {
+      "comment" : "Cook Together step kind: hands-off (oven, simmering, resting)",
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pasivo"
+          }
+        }
+      }
+    },
+    "Produce" : {
+      "comment" : "Grocery aisle",
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Frutas y verduras"
+          }
+        }
+      }
+    },
+    "Roast Chicken" : {
+      "comment" : "Example dish in the widget placeholder",
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pollo asado"
+          }
+        }
+      }
+    },
+    "Salad" : {
+      "comment" : "Recipe course",
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ensalada"
+          }
+        }
+      }
+    },
+    "Sample Dinner" : {
+      "comment" : "Built-in sample menu",
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Cena de muestra"
+          }
+        }
+      }
+    },
+    "Shows your active timer, or today's meal plan." : {
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Muestra tu temporizador activo o el plan de comidas de hoy."
+          }
+        }
+      }
+    },
+    "Side" : {
+      "comment" : "Recipe course",
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Guarnición"
+          }
+        }
+      }
+    },
+    "Snacks" : {
+      "comment" : "Grocery aisle",
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Botanas"
+          }
+        }
+      }
+    },
+    "Soup" : {
+      "comment" : "Recipe course",
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sopa"
+          }
+        }
+      }
+    },
+    "Spices" : {
+      "comment" : "Grocery aisle",
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Especias"
+          }
+        }
+      }
+    },
+    "Thanksgiving Dinner" : {
+      "comment" : "Built-in sample menu",
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Cena de Acción de Gracias"
+          }
+        }
+      }
+    },
+    "Timer Done" : {
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Temporizador terminado"
+          }
+        }
+      }
+    },
+    "Today's Plan" : {
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Plan de hoy"
+          }
+        }
+      }
+    }
+  },
+  "version" : "1.0"
+}

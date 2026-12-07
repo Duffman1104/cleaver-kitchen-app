@@ -1,0 +1,864 @@
+// L10N-ES: Spanish (es, neutral Latin American / US) for every key in the
+// app, widget and share-extension String Catalogs. One "English<TAB>Spanish"
+// pair per line; plural keys are in es_plurals.tsv. build_catalogs.py writes
+// the .xcstrings from these; check_catalogs.py fails on anything missing.
+// Glossary: Cook Together = Cocinar juntos · Cooking Mode = Modo cocina ·
+// Library = Biblioteca · Meal Plan = Plan de comidas · Shopping List = Lista
+// de compras · serve time = hora de servir · tú form. "Cleaver Kitchen Pro"
+// stays as is. Never say dishes "finish together".
+Library	Biblioteca
+Meal Plan	Plan de comidas
+Shopping	Compras
+Timers	Temporizadores
+Settings	Configuración
+Couldn't add the sample dishes	No se pudieron agregar los platos de muestra
+OK	Aceptar
+Recipe Not Imported	Receta no importada
+Your free library is full (%lld recipes, archived ones count). The recipe you shared wasn't imported — upgrade to Cleaver Kitchen Pro or remove a recipe, then share it again.	Tu biblioteca gratuita está llena (%lld recetas, contando las archivadas). La receta que compartiste no se importó: pásate a Cleaver Kitchen Pro o quita una receta y vuelve a compartirla.
+Something went wrong saving the sample recipes. Nothing was changed.	Algo salió mal al guardar las recetas de muestra. No se cambió nada.
+Remove recipe items only, keep my store items	Quitar solo los artículos de recetas y conservar los de mis tiendas
+Remove all items from this recipe	Quitar todos los artículos de esta receta
+Remove all items from these recipes	Quitar todos los artículos de estas recetas
+Remove this recipe's items?	¿Quitar los artículos de esta receta?
+Remove recipe items?	¿Quitar los artículos de recetas?
+Cancel	Cancelar
+Shopping List	Lista de compras
+Your iCloud storage is full, so this list can't be shared from this phone. Free up space or have someone else share it with you.	Tu almacenamiento de iCloud está lleno, así que esta lista no se puede compartir desde este teléfono. Libera espacio o pide a otra persona que la comparta contigo.
+CloudKit error %lld: %@	Error de CloudKit %lld: %@
+Only the person who shared the list can invite others.	Solo la persona que compartió la lista puede invitar a otros.
+Couldn't create the share. Check that you're signed in to iCloud.	No se pudo compartir. Revisa que hayas iniciado sesión en iCloud.
+Couldn't create the share. %@	No se pudo compartir. %@
+This iPhone isn't signed in to iCloud. Open Settings, tap your name, and sign in.	Este iPhone no tiene sesión iniciada en iCloud. Abre Configuración, toca tu nombre e inicia sesión.
+iCloud is restricted on this iPhone (Screen Time or a profile).	iCloud está restringido en este iPhone (Tiempo en pantalla o un perfil).
+iCloud is temporarily unavailable. Open Settings, tap your name, and finish any iCloud prompts, then try again.	iCloud no está disponible por el momento. Abre Configuración, toca tu nombre, completa los avisos de iCloud y vuelve a intentarlo.
+Couldn't check the iCloud account (status %lld). Make sure iCloud Drive is on for Cleaver.	No se pudo revisar la cuenta de iCloud (estado %lld). Asegúrate de que iCloud Drive esté activado para Cleaver.
+%lld	%lld
+Items you haven't assigned, or that you can buy anywhere. They show with every store.	Artículos que no has asignado o que puedes comprar en cualquier lugar. Aparecen con todas las tiendas.
+Renames the store	Cambia el nombre de la tienda
+Delete	Eliminar
+Rename	Renombrar
+Add Store	Agregar tienda
+Your stores	Tus tiendas
+Split one list between stores like Kroger and Costco, then shop one store at a time. Long-press or swipe an item on the list to choose its store.	Divide una lista entre tiendas como Kroger y Costco, y luego compra en una tienda a la vez. Mantén presionado o desliza un artículo de la lista para elegir su tienda.
+Stores	Tiendas
+Done	Listo
+Rename Store	Renombrar tienda
+Save	Guardar
+Delete “%@”?	¿Eliminar “%@”?
+Delete Store	Eliminar tienda
+Its items stay on your list under %@.	Sus artículos se quedan en tu lista en %@.
+New Store	Nueva tienda
+Add	Agregar
+Store name, e.g. Costco	Nombre de la tienda, p. ej., Costco
+Cook Together Plan	Plan de Cocinar juntos
+Cleaver Cook Plan	Plan de cocina de Cleaver
+%@ – Cook Plan	%@ – Plan de cocina
+Planned with Cleaver Kitchen · Plan yours free:	Planeado con Cleaver Kitchen · Planea el tuyo gratis:
+%lld sec	%lld s
+%lld min	%lld min
+%lld min %lld sec	%lld min %lld s
+%lld-%lld sec	%lld-%lld s
+%lld-%lld min	%lld-%lld min
+Any store	Cualquier tienda
+“%@” is built in.	“%@” ya viene incluida.
+Enter a store name.	Escribe el nombre de una tienda.
+You already have a store called “%@”.	Ya tienes una tienda llamada “%@”.
+Add a few side dishes so each day gets a side.	Agrega algunas guarniciones para que cada día tenga una.
+This doesn't look like a Cleaver Kitchen backup file.	Esto no parece un archivo de respaldo de Cleaver Kitchen.
+This page has no recipe card, so Cleaver read the page text. Check the ingredients and steps before saving.	Esta página no tiene una tarjeta de receta, así que Cleaver leyó el texto de la página. Revisa los ingredientes y los pasos antes de guardar.
+Nothing was sorted into ingredients or steps. The post text is in Notes — add the ingredients and steps yourself.	No se pudo separar nada en ingredientes o pasos. El texto de la publicación está en Notas: agrega tú los ingredientes y los pasos.
+Found the ingredients but no steps. Add the steps below, or paste the full text with a “Steps” heading.	Se encontraron los ingredientes, pero no los pasos. Agrega los pasos abajo o pega el texto completo con un encabezado “Pasos”.
+Found steps but no ingredient list. Add the ingredients below if you need them.	Se encontraron pasos, pero no una lista de ingredientes. Agrega los ingredientes abajo si los necesitas.
+No ingredient list or “Steps” heading was found, so these steps were picked out by their cooking verbs. Check them carefully.	No se encontró una lista de ingredientes ni un encabezado “Pasos”, así que estos pasos se eligieron por sus verbos de cocina. Revísalos con cuidado.
+Text that wasn’t clearly an ingredient or a step was put in Notes instead of the steps.	El texto que no era claramente un ingrediente o un paso se puso en Notas en lugar de en los pasos.
+cups	tazas
+cup	taza
+tbsp	cda
+tsp	cdta
+pinches	pizcas
+pinch	pizca
+dashes	chorritos
+dash	chorrito
+cloves	dientes
+clove	diente
+cans	latas
+can	lata
+jars	frascos
+jar	frasco
+packages	paquetes
+package	paquete
+sticks	barras
+stick	barra
+slices	rebanadas
+slice	rebanada
+pieces	piezas
+piece	pieza
+bunches	manojos
+bunch	manojo
+heads	cabezas
+head	cabeza
+sprigs	ramitas
+sprig	ramita
+stalks	tallos
+stalk	tallo
+Title	Título
+Ingredient	Ingrediente
+New Step	Nuevo paso
+Joins Line Above	Se une a la línea de arriba
+Note	Nota
+Servings / Time	Porciones / tiempo
+Ignore	Ignorar
+Show All Recipes	Mostrar todas las recetas
+Tags	Etiquetas
+No Archived Recipes	No hay recetas archivadas
+Recipes you archive from the Library show up here.	Las recetas que archives desde la Biblioteca aparecen aquí.
+Restore	Restaurar
+Archived Recipes	Recetas archivadas
+Delete Recipe?	¿Eliminar receta?
+This permanently deletes “%@”. This can't be undone.	Esto elimina “%@” de forma permanente. No se puede deshacer.
+%@ — Step %lld	%@ — Paso %lld
+Ingredients.	Ingredientes.
+No Steps	Sin pasos
+Stop listening	Dejar de escuchar
+Talk to Cleaver Kitchen	Habla con Cleaver Kitchen
+Listening…	Escuchando…
+Hold to talk: “next”, “back”, “timer”, “read”, “read ingredients”	Mantén presionado para hablar: “siguiente”, “atrás”, “temporizador”, “leer”, “leer ingredientes”
+Your recipe library starts here	Tu biblioteca de recetas empieza aquí
+Save recipes from a link (including Pinterest pins), a photo, or the share sheet, then cook several dishes at once on one timeline.	Guarda recetas desde un enlace (incluidos los pines de Pinterest), una foto o el menú Compartir, y luego cocina varios platos a la vez en una sola línea de tiempo.
+Add your first recipe	Agrega tu primera receta
+Try a sample dinner	Prueba una cena de muestra
+Try a Thanksgiving dinner	Prueba una cena de Acción de Gracias
+Each adds sample dishes (2 for dinner, 5 for Thanksgiving) and builds one timeline for them. Samples don't count toward your recipes, and you can remove them any time.	Cada una agrega platos de muestra (2 para la cena, 5 para Acción de Gracias) y arma una línea de tiempo para ellos. Las muestras no cuentan como recetas tuyas y puedes quitarlas cuando quieras.
+From a link	Desde un enlace
+From a photo	Desde una foto
+Share from another app	Comparte desde otra app
+Send a recipe to Cleaver Kitchen from the app you found it in.	Envía una receta a Cleaver Kitchen desde la app donde la encontraste.
+Open a recipe page in Safari, or a recipe post in another app.	Abre la página de una receta en Safari o una publicación con una receta en otra app.
+Tap the Share button.	Toca el botón Compartir.
+Choose Cleaver Kitchen. If you don't see it, scroll the row of apps and tap More.	Elige Cleaver Kitchen. Si no la ves, desliza la fila de apps y toca Más.
+Cleaver Kitchen opens with the recipe ready to review before you save it.	Cleaver Kitchen se abre con la receta lista para que la revises antes de guardarla.
+Shows the full name	Muestra el nombre completo
+Full name: %@	Nombre completo: %@
+Filed under	Archivada en
+Automatic (%@)	Automático (%@)
+# (numbers & symbols)	# (números y símbolos)
+Filed under %@	Archivada en %@
+Choose the Library section for this recipe	Elige la sección de la Biblioteca para esta receta
+Automatic — follows the title.	Automático: sigue el título.
+Chosen by you — stays even if you rename the recipe.	Elegida por ti: se mantiene aunque cambies el nombre de la receta.
+Reset to Automatic (%@)	Volver a automático (%@)
+Recipe photo	Foto de la receta
+Remove Photo	Quitar foto
+Replace Photo	Cambiar foto
+Photo	Foto
+Add Photo	Agregar foto
+This recipe has no photo. You can add one now or later.	Esta receta no tiene foto. Puedes agregar una ahora o después.
+Please check	Revisa esto
+Source	Fuente
+Servings	Porciones
+Couldn't confidently parse this line	No se pudo interpretar bien esta línea
+To Steps	A pasos
+No ingredients were found.	No se encontraron ingredientes.
+Add Ingredient	Agregar ingrediente
+Ingredients (%lld)	Ingredientes (%lld)
+Tap a line to edit it. Swipe right to move it to Steps, left to delete, or touch and hold to merge or split.	Toca una línea para editarla. Desliza a la derecha para moverla a Pasos, a la izquierda para eliminarla, o mantén presionado para unirla o dividirla.
+Step	Paso
+To Ingredients	A ingredientes
+No steps were found.	No se encontraron pasos.
+Add Step	Agregar paso
+Steps (%lld)	Pasos (%lld)
+Swipe right to move a line to Ingredients. Touch and hold to merge with the step above or split. Use Edit to reorder.	Desliza a la derecha para mover una línea a Ingredientes. Mantén presionado para unirla con el paso de arriba o dividirla. Usa Editar para reordenar.
+Description	Descripción
+Notes	Notas
+Intro text, tips and anything else that wasn't clearly an ingredient or a step. Saved with the recipe.	Texto de introducción, consejos y todo lo que no era claramente un ingrediente o un paso. Se guarda con la receta.
+Review Import	Revisar importación
+Move to Steps	Mover a Pasos
+Merge with Line Above	Unir con la línea de arriba
+Split Line	Dividir línea
+Move to Ingredients	Mover a Ingredientes
+Merge with Step Above	Unir con el paso de arriba
+Split Step	Dividir paso
+Untitled Recipe	Receta sin título
+Import Text as Notes, Then Edit	Importar el texto como notas y editar
+Link	Enlace
+Text	Texto
+Import from	Importar desde
+https://...	https://...
+Recipe URL	URL de la receta
+Works with recipe sites, YouTube, Instagram, X (x.com), and Pinterest pins (pin.it or pinterest.com/pin/…). For Pinterest, Share → Cleaver Kitchen from the pin, or paste the pin link — Cleaver follows the recipe website behind the pin when there is one. Board links aren't supported.	Funciona con sitios de recetas, YouTube, Instagram, X (x.com) y pines de Pinterest (pin.it o pinterest.com/pin/…). En Pinterest, usa Compartir → Cleaver Kitchen desde el pin o pega el enlace del pin: Cleaver sigue el sitio de la receta detrás del pin cuando lo hay. Los enlaces de tableros no son compatibles.
+Recipe Text	Texto de la receta
+Paste a recipe from a post, note, or message. Put the title on the first line, then ingredients and steps (with “Ingredients” and “Steps” headings or numbered steps). Hashtags, links and “follow me” lines are ignored. You can check and edit everything before saving.	Pega una receta de una publicación, nota o mensaje. Pon el título en la primera línea y luego los ingredientes y los pasos (con los encabezados “Ingredients” y “Steps” o con pasos numerados). Se ignoran los hashtags, los enlaces y las líneas de “sígueme”. Puedes revisar y editar todo antes de guardar.
+Open in In-App Browser	Abrir en el navegador de la app
+Paste Post Text Instead	Pegar el texto de la publicación
+Paste Recipe Text Instead	Pegar el texto de la receta
+Import Recipe	Importar receta
+Import	Importar
+Pasted text	Texto pegado
+Cook more than one dish	Cocina más de un plato
+One timeline, one serve time	Una línea de tiempo, una hora de servir
+Follow it step by step	Síguela paso a paso
+Pick your dishes and the time you want to eat. Cleaver Kitchen builds one timeline.	Elige tus platos y la hora a la que quieres comer. Cleaver Kitchen arma una sola línea de tiempo.
+Cleaver Kitchen works backward from your serve time. Step times are estimates.	Cleaver Kitchen trabaja hacia atrás desde tu hora de servir. Los tiempos de los pasos son aproximados.
+Move through steps by tapping, or turn on Voice Control in Settings and hold the mic to say “next”, “back” or “timer”. Timers are built into Cooking Mode.	Avanza por los pasos tocando la pantalla, o activa el Control por voz en Configuración y mantén presionado el micrófono para decir “siguiente”, “atrás” o “temporizador”. Los temporizadores vienen integrados en el Modo cocina.
+Skip	Omitir
+Try it with a sample dinner	Pruébalo con una cena de muestra
+Start with my own recipes	Empezar con mis recetas
+Next	Siguiente
+EXAMPLE • SERVE AT 7:30 PM	EJEMPLO • SERVIR A LAS 7:30 P. M.
+7:00 PM	7:00 p. m.
+Potatoes go in the oven	Las papas entran al horno
+Roast 30 min	Asar 30 min
+7:18 PM	7:18 p. m.
+Salmon joins the oven	El salmón entra al horno
+Roast 12 min	Asar 12 min
+7:30 PM	7:30 p. m.
+Plate and serve	Emplatar y servir
+Your serve time	Tu hora de servir
+A–Z	A–Z
+Recently added	Agregadas recientemente
+Recently cooked	Cocinadas recientemente
+Cook time	Tiempo de cocción
+No Matches	Sin resultados
+Try a different search, course, or tag filter.	Prueba otra búsqueda, otro tiempo de comida u otra etiqueta.
+Search recipes	Buscar recetas
+Archived	Archivadas
+Shows recipes you've archived	Muestra las recetas que archivaste
+Cook Together	Cocinar juntos
+Sort	Ordenar
+From URL / Pinterest	Desde URL / Pinterest
+From Pasted Text	Desde texto pegado
+From Photo	Desde una foto
+Find on the Web	Buscar en la web
+Remove sample recipes?	¿Quitar las recetas de muestra?
+Remove	Quitar
+This removes only the built-in sample dishes. Your own recipes aren't touched.	Esto quita solo los platos de muestra incluidos. Tus recetas no se tocan.
+Couldn't add the sample dinner	No se pudo agregar la cena de muestra
+This permanently deletes “%@”, including its ingredients and steps. This can't be undone.	Esto elimina “%@” de forma permanente, con sus ingredientes y pasos. No se puede deshacer.
+Favorites	Favoritas
+Sample recipes	Recetas de muestra
+Remove sample recipes	Quitar recetas de muestra
+Start Cooking	Empezar a cocinar
+Add to Meal Plan…	Agregar al plan de comidas…
+Set Course	Elegir tiempo de comida
+Archive	Archivar
+Delete Recipe	Eliminar receta
+All (%lld)	Todas (%lld)
+More…	Más…
+Auto-Tag	Etiquetar automáticamente
+Hide	Ocultar
+No obvious matches — use Set Course on a card instead.	No hay coincidencias claras: usa Elegir tiempo de comida en una tarjeta.
+Alphabet index	Índice alfabético
+Sample	Muestra
+Sample recipe	Receta de muestra
+Favorite	Favorita
+Cooked %lld×	Cocinada %lld×
+Add a staple item, e.g. “salt”	Agrega un básico, p. ej., “sal”
+Ingredients matching a staple by name are left off the shopping list when you add a recipe. Remove a staple (it ran out?) to add it to the shopping list instead.	Los ingredientes que coinciden por nombre con un básico no se agregan a la lista de compras cuando agregas una receta. Quita un básico (¿se acabó?) para que sí se agregue a la lista.
+Staples	Básicos
+Pantry Staples	Básicos de la despensa
+Removed “%@” from your shopping list	Se quitó “%@” de tu lista de compras
+Added “%@” to your shopping list	Se agregó “%@” a tu lista de compras
+Plan Your Own Thanksgiving	Planea tu propio Día de Acción de Gracias
+Cleaver Kitchen Pro	Cleaver Kitchen Pro
+Bring in your family’s recipes and Cook Together times the whole menu. Pro gives you unlimited recipes and Cook Together for 3 or more dishes at once.	Trae las recetas de tu familia y Cocinar juntos organiza los tiempos de todo el menú. Pro te da recetas ilimitadas y Cocinar juntos para 3 o más platos a la vez.
+Unlimited recipes, plus Cook Together for 3 or more dishes at once.	Recetas ilimitadas, además de Cocinar juntos para 3 o más platos a la vez.
+Upgrade	Mejorar
+Close	Cerrar
+Restoring…	Restaurando…
+Restore Purchases	Restaurar compras
+Redeem Offer Code	Canjear código de oferta
+Pro restored	Pro restaurado
+Subscriptions auto-renew unless cancelled at least 24 hours before the end of the current period. Manage or cancel any time in the Settings app: tap your name, then Subscriptions.	Las suscripciones se renuevan automáticamente a menos que se cancelen al menos 24 horas antes del final del periodo actual. Adminístralas o cancélalas cuando quieras en la app Configuración: toca tu nombre y luego Suscripciones.
+Privacy Policy	Política de privacidad
+Terms of Use	Términos de uso
+Loading plans…	Cargando planes…
+No subscription plans are available right now.	No hay planes de suscripción disponibles en este momento.
+Try Again	Reintentar
+One-time purchase	Compra única
+Subscription	Suscripción
+Best value	Mejor precio
+%@, %@, %@	%@, %@, %@
+per month	al mes
+per year	al año
+per week	a la semana
+per day	al día
+Get %@	Obtener %@
+%@ per year. Cancel anytime.	%@ al año. Cancela cuando quieras.
+No Photo Yet	Aún no hay foto
+Take a photo of a recipe card or cookbook page, or choose one from your library.	Toma una foto de una tarjeta de receta o de la página de un libro de cocina, o elige una de tu fototeca.
+Take Photo	Tomar foto
+Choose from Library	Elegir de la fototeca
+Choose from Files	Elegir de Archivos
+Recognizing text…	Reconociendo el texto…
+Recognized Text	Texto reconocido
+Edit Text	Editar texto
+Tag Lines	Etiquetar líneas
+Each line is marked as we read it. Tap a tag to fix it, then Continue.	Cada línea se marca según la leemos. Toca una etiqueta para corregirla y luego toca Continuar.
+Fix any misread words, or switch to Tag Lines to say which lines are ingredients and which are steps.	Corrige las palabras mal leídas o cambia a Etiquetar líneas para indicar qué líneas son ingredientes y cuáles son pasos.
+Import from Photo	Importar desde una foto
+Continue	Continuar
+That file couldn’t be read as an image. Try a JPEG, HEIC or PNG.	Ese archivo no se pudo leer como imagen. Prueba con un JPEG, HEIC o PNG.
+Couldn't find any text in that photo. Try a clearer, well-lit shot.	No se encontró texto en esa foto. Prueba con una toma más clara y bien iluminada.
+Text recognition failed: %@	Falló el reconocimiento de texto: %@
+Line is	La línea es
+%@, tagged %@	%@, etiquetada como %@
+Ingredients	Ingredientes
+Steps	Pasos
+%lld. %@	%lld. %@
+Sample recipe — it doesn't count toward your %lld free recipes, and you can delete it any time.	Receta de muestra: no cuenta para tus %lld recetas gratis y puedes eliminarla cuando quieras.
+%lld min prep	%lld min de preparación
+%lld min cook	%lld min de cocción
+Course	Tiempo de comida
+Add to Shopping List	Agregar a la lista de compras
+Add to Meal Plan	Agregar al plan de comidas
+Remove from Shopping List	Quitar de la lista de compras
+Removed %lld, kept %lld of your items	Se quitaron %lld y se conservaron %lld de tus artículos
+Removed from Shopping List	Se quitó de la lista de compras
+Section	Sección
+On	Activado
+Off	Desactivado
+Rename Recipe	Renombrar receta
+Add Tag	Agregar etiqueta
+Tag	Etiqueta
+My Notes	Mis notas
+Rating	Calificación
+Not rated	Sin calificar
+%lld of 5 stars	%lld de 5 estrellas
+e.g. “used half the salt, great with rice”	p. ej., “usé la mitad de la sal, queda muy bien con arroz”
+My notes	Mis notas
+Added to Shopping List	Se agregó a la lista de compras
+Couldn't add to Shopping List: %@	No se pudo agregar a la lista de compras: %@
+Remove tag %@	Quitar la etiqueta %@
+iCloud Sync	Sincronización con iCloud
+iCloud	iCloud
+Your recipes, meal plans, and shopping list are saved in your own iCloud account, so they're the same on your iPhone and iPad and come back if you delete and reinstall the app. Free for everyone. Cleaver Kitchen has no servers and can't see your data.	Tus recetas, planes de comidas y lista de compras se guardan en tu propia cuenta de iCloud, así que son los mismos en tu iPhone y tu iPad, y vuelven si eliminas y reinstalas la app. Gratis para todos. Cleaver Kitchen no tiene servidores y no puede ver tus datos.
+Appearance	Apariencia
+Units	Unidades
+US	EE. UU.
+Metric	Métrico
+Changes how ingredient amounts are shown: cups, ounces, and pounds, or millilitres and grams.	Cambia cómo se muestran las cantidades de los ingredientes: tazas, onzas y libras, o mililitros y gramos.
+Plain A–Z	A–Z simple
+Recipes are filed by the first letter of their title exactly as shown.	Las recetas se archivan por la primera letra de su título, tal como aparece.
+Smart filing skips words like “The,” “Easy,” or “Crock-Pot” so “Crock-Pot Breakfast Casserole” is under B. You can also pick a letter for any recipe on its page. Turn on Plain A–Z to file by the first letter instead.	El archivo inteligente omite palabras como “The”, “Easy” o “Crock-Pot” (en títulos en inglés), así que “Crock-Pot Breakfast Casserole” queda en la B. También puedes elegir una letra para cualquier receta en su página. Activa A–Z simple para archivar por la primera letra.
+Voice Control	Control por voz
+Cooking Mode	Modo cocina
+Hands-free while cooking. Say “Next” or “Back” to move between steps, “Read” to hear the current step, “Read ingredients” to hear the ingredient list, and “Timer” to start the step’s timer. Uses the microphone only while Cooking Mode is open.	Manos libres mientras cocinas. Di “Siguiente” o “Atrás” para moverte entre pasos, “Leer” para escuchar el paso actual, “Leer ingredientes” para escuchar la lista de ingredientes y “Temporizador” para iniciar el temporizador del paso. Usa el micrófono solo mientras el Modo cocina está abierto.
+Forget My Aisle Choices (%lld)	Olvidar mis pasillos elegidos (%lld)
+Pantry staples are left off the shopping list. When you move an item to a different aisle (touch and hold it), Cleaver Kitchen remembers that for next time on this device.	Los básicos de la despensa no se agregan a la lista de compras. Cuando mueves un artículo a otro pasillo (mantenlo presionado), Cleaver Kitchen lo recuerda para la próxima vez en este dispositivo.
+Read Long X Posts & Photos via fxtwitter.com	Leer publicaciones largas y fotos de X con fxtwitter.com
+Importing	Importación
+Importing an X post link reads it from X directly, which only returns the first part of long posts and never includes the post's photo. Turn this on to fetch long posts in full, and their photos, from fxtwitter.com, a third-party service — it will see the post's author and ID (and your IP address). Off by default. (Importing from the in-app browser always includes the photo.)	Al importar el enlace de una publicación de X, se lee directamente desde X, que solo devuelve la primera parte de las publicaciones largas y nunca incluye la foto. Activa esta opción para obtener las publicaciones largas completas, con sus fotos, desde fxtwitter.com, un servicio de terceros que verá el autor y el ID de la publicación (y tu dirección IP). Desactivado de forma predeterminada. (Al importar desde el navegador de la app, la foto siempre se incluye).
+Sample Menus	Menús de muestra
+Adds built-in sample dishes and opens them in Cook Together. Samples don't count toward your recipes.	Agrega platos de muestra incluidos y los abre en Cocinar juntos. Las muestras no cuentan como recetas tuyas.
+Removes the built-in sample dishes (sample dinner and Thanksgiving). Your own recipes aren't touched.	Quita los platos de muestra incluidos (la cena de muestra y Acción de Gracias). Tus recetas no se tocan.
+Couldn’t create the backup file. Try again.	No se pudo crear el archivo de respaldo. Inténtalo de nuevo.
+Export All Recipes	Exportar todas las recetas
+No recipes to export yet.	Aún no hay recetas para exportar.
+Export	Exportar
+Saves everything in your library — ingredients, steps, notes, ratings and photos — as a single JSON file you can back up or move elsewhere.	Guarda todo lo de tu biblioteca (ingredientes, pasos, notas, calificaciones y fotos) en un solo archivo JSON que puedes respaldar o llevar a otro lugar.
+Import Backup	Importar respaldo
+Reload recipes from a JSON file exported by Cleaver Kitchen — handy if you deleted some by mistake or reinstalled the app. Photos come back too, from backups made with this version or later.	Vuelve a cargar recetas desde un archivo JSON exportado por Cleaver Kitchen; es útil si eliminaste algunas por error o reinstalaste la app. Las fotos también vuelven si el respaldo se hizo con esta versión o una posterior.
+How Cleaver Kitchen works	Cómo funciona Cleaver Kitchen
+Send Feedback	Enviar comentarios
+Help	Ayuda
+Questions, bugs, or ideas: %@	Preguntas, errores o ideas: %@
+Cleaver Kitchen Pro — thank you!	Cleaver Kitchen Pro: ¡gracias!
+Cleaver Kitchen Free — up to 15 recipes	Cleaver Kitchen gratis: hasta 15 recetas
+Upgrade to Cleaver Kitchen Pro	Pásate a Cleaver Kitchen Pro
+Copy	Copiar
+Couldn't read that file: %@	No se pudo leer ese archivo: %@
+Couldn't restore that backup: %@	No se pudo restaurar ese respaldo: %@
+Use with Siri	Usar con Siri
+Say “Add milk and eggs to my Cleaver list” or “What’s on my Cleaver list?”	Di “Agrega leche y huevos a mi lista de Cleaver” o “¿Qué hay en mi lista de Cleaver?”
+Set Up	Configurar
+Store	Tienda
+Aisle	Pasillo
+All stores	Todas las tiendas
+Delete Item	Eliminar artículo
+Aisle: %@	Pasillo: %@
+New Store…	Nueva tienda…
+Nothing for this store yet.	Aún no hay nada para esta tienda.
+Shopping List Is Empty	La lista de compras está vacía
+Add items from a recipe's detail screen, or tap + to add one yourself.	Agrega artículos desde la pantalla de una receta o toca + para agregar uno tú.
+for %@ +%lld	para %@ +%lld
+for %@	para %@
+Item name	Nombre del artículo
+Cleaver Kitchen files it under the aisle it most likely belongs in.	Cleaver Kitchen lo coloca en el pasillo donde lo más probable es que esté.
+Add Item	Agregar artículo
+Checked off	Marcado
+Not checked off	Sin marcar
+Group by	Agrupar por
+Group by %@	Agrupar por %@
+Manage Stores…	Administrar tiendas…
+Leave Shared List…	Salir de la lista compartida…
+Manage Sharing…	Administrar uso compartido…
+Share List…	Compartir lista…
+Clear Checked Items (%lld)…	Borrar artículos marcados (%lld)…
+Remove Recipe Items…	Quitar artículos de recetas…
+Clear List…	Borrar lista…
+More	Más
+Couldn't Share	No se pudo compartir
+Leave Shared List?	¿Salir de la lista compartida?
+Leave	Salir
+Your list stays on this device, but it stops syncing with the people you shared it with.	Tu lista se queda en este dispositivo, pero deja de sincronizarse con las personas con quienes la compartiste.
+Clear Checked Items?	¿Borrar los artículos marcados?
+Clear Checked	Borrar marcados
+Clear Shopping List?	¿Borrar la lista de compras?
+Clear List	Borrar lista
+Timer · %@	Temporizador · %@
+No Active Timers	No hay temporizadores activos
+Timers you start from a recipe step show up here.	Los temporizadores que inicias desde un paso de una receta aparecen aquí.
+Name (optional) — e.g. Pasta	Nombre (opcional), p. ej., Pasta
+Start %@ Timer	Iniciar temporizador de %@
+Add a Timer	Agregar un temporizador
+Paused	En pausa
++1 min	+1 min
+Add one minute to %@	Agregar un minuto a %@
+Resume %@	Reanudar %@
+Pause %@	Pausar %@
+Stop %@	Detener %@
+Stop This Timer?	¿Detener este temporizador?
+"%@" was started from Cooking Mode. Stop it?	“%@” se inició desde el Modo cocina. ¿Detenerlo?
+Already in Your Library	Ya está en tu biblioteca
+Open It	Abrirla
+Save a Copy	Guardar una copia
+“%@” was already imported from this link. Open it, or save a copy?	“%@” ya se importó desde este enlace. ¿Abrirla o guardar una copia?
+That doesn't look like a valid URL.	Eso no parece una URL válida.
+Open it in the in-app browser or share the post text instead.	Ábrela en el navegador de la app o comparte el texto de la publicación.
+Scroll until the post is showing (sign in to X if it asks), then try again, or share the post text instead.	Desplázate hasta que se vea la publicación (inicia sesión en X si te lo pide) y vuelve a intentarlo, o comparte el texto de la publicación.
+X only gives out the first part of long posts, so this one is cut off.	X solo entrega la primera parte de las publicaciones largas, así que esta está cortada.
+This post starts a thread, and X only gives out one post at a time, so the recipe is incomplete.	Esta publicación inicia un hilo y X solo entrega una publicación a la vez, así que la receta está incompleta.
+Couldn't read this post. It may be private, from a protected account, or deleted.	No se pudo leer esta publicación. Puede ser privada, de una cuenta protegida o haber sido eliminada.
+Couldn't read this post.	No se pudo leer esta publicación.
+Couldn't read this X Article without opening it.	No se pudo leer este artículo de X sin abrirlo.
+Couldn't reach X: %@	No se pudo conectar con X: %@
+You can still open the post in the in-app browser or share its text.	Aún puedes abrir la publicación en el navegador de la app o compartir su texto.
+Open the post in the in-app browser to bring its photo in, or add one below.	Abre la publicación en el navegador de la app para traer su foto, o agrega una abajo.
+Add one below.	Agrega una abajo.
+This post has a photo, but X doesn't share photos through a plain link.	Esta publicación tiene una foto, pero X no comparte las fotos a través de un enlace simple.
+Cleaver Kitchen couldn't find an ingredient list or step-by-step instructions in this post, so nothing was imported. Guessing would put the wrong lines in your recipe. If the recipe is in the post, paste its text with “Ingredients” and “Steps” headings (or numbered steps). You can also import the text as notes and fill in the recipe yourself.	Cleaver Kitchen no encontró una lista de ingredientes ni instrucciones paso a paso en esta publicación, así que no se importó nada. Adivinar pondría líneas equivocadas en tu receta. Si la receta está en la publicación, pega su texto con los encabezados “Ingredients” y “Steps” (o con pasos numerados). También puedes importar el texto como notas y completar la receta tú.
+That page wasn't found (error %lld). Check the link and try again.	No se encontró esa página (error %lld). Revisa el enlace y vuelve a intentarlo.
+That site didn't let Cleaver Kitchen read the page (error %lld). Open it in the in-app browser and tap Import there, or paste the recipe text.	Ese sitio no dejó que Cleaver Kitchen leyera la página (error %lld). Ábrela en el navegador de la app y toca Importar ahí, o pega el texto de la receta.
+Couldn't read that page's content.	No se pudo leer el contenido de esa página.
+That link starts with http://, and the secure version of the page didn't load. Open it in the in-app browser and tap Import there, or paste the recipe text.	Ese enlace empieza con http:// y la versión segura de la página no cargó. Ábrela en el navegador de la app y toca Importar ahí, o pega el texto de la receta.
+Couldn't load that page: %@	No se pudo cargar esa página: %@
+That pin.it link couldn't be opened. Open the pin in Pinterest and use Share → Cleaver Kitchen, or paste the recipe website link from the pin.	No se pudo abrir ese enlace de pin.it. Abre el pin en Pinterest y usa Compartir → Cleaver Kitchen, o pega el enlace del sitio de la receta que aparece en el pin.
+Board links can't be imported in one go (Pinterest doesn't allow apps to read a whole board without their API, which Cleaver doesn't use). Open a pin on the board, then Share → Cleaver Kitchen, or paste that pin's link.	Los enlaces de tableros no se pueden importar de una vez (Pinterest no permite que las apps lean un tablero completo sin su API, que Cleaver no usa). Abre un pin del tablero y luego usa Compartir → Cleaver Kitchen, o pega el enlace de ese pin.
+Couldn't read that Pinterest pin.	No se pudo leer ese pin de Pinterest.
+the linked site	el sitio enlazado
+Imported via Pinterest — recipe taken from %@.	Importada desde Pinterest: receta tomada de %@.
+That pin has no recipe website link and no description to import. Open the pin in Pinterest and copy the recipe site link, or paste the recipe text.	Ese pin no tiene un enlace a un sitio de recetas ni una descripción para importar. Abre el pin en Pinterest y copia el enlace del sitio de la receta, o pega el texto de la receta.
+Pinterest recipe	Receta de Pinterest
+Couldn't read the recipe site this pin links to (%@) — imported the pin's title, description and photo instead. Check ingredients and steps before saving.	No se pudo leer el sitio de recetas al que enlaza este pin (%@), así que se importaron el título, la descripción y la foto del pin. Revisa los ingredientes y los pasos antes de guardar.
+This Pinterest pin had no recipe website link — imported the pin's title, description and photo. Check ingredients and steps before saving.	Este pin de Pinterest no tenía un enlace a un sitio de recetas, así que se importaron su título, descripción y foto. Revisa los ingredientes y los pasos antes de guardar.
+Couldn't load that Pinterest pin: %@	No se pudo cargar ese pin de Pinterest: %@
+Shared text	Texto compartido
+Couldn't parse that page: %@	No se pudo interpretar esa página: %@
+There's no text to work with.	No hay texto con el que trabajar.
+Couldn't turn that into a recipe: %@	No se pudo convertir eso en una receta: %@
+Couldn't save that recipe: %@	No se pudo guardar esa receta: %@
+Adding Photo…	Agregando foto…
+Couldn’t open that file: %@	No se pudo abrir ese archivo: %@
+Couldn’t Add Photo	No se pudo agregar la foto
+That image couldn’t be read. Try a JPEG, HEIC or PNG photo.	No se pudo leer esa imagen. Prueba con una foto JPEG, HEIC o PNG.
+Importing…	Importando…
+Timer Done	Temporizador terminado
+All Recipes	Todas las recetas
+Courses	Tiempos de comida
+All Steps	Todos los pasos
+Next Step	Paso siguiente
+Previous Step	Paso anterior
+Start Timer	Iniciar temporizador
+Speech recognition isn't allowed — check Settings.	El reconocimiento de voz no está permitido. Revisa Configuración.
+Microphone access isn't allowed — check Settings.	El acceso al micrófono no está permitido. Revisa Configuración.
+Speech recognition isn't available right now.	El reconocimiento de voz no está disponible en este momento.
+Couldn't start the microphone: %@	No se pudo activar el micrófono: %@
+Didn't catch that — try “next”, “back”, “timer”, “read”, or “read ingredients”.	No te entendí. Prueba con “siguiente”, “atrás”, “temporizador”, “leer” o “leer ingredientes”.
+Couldn't check your iCloud account.	No se pudo revisar tu cuenta de iCloud.
+Your iCloud storage is full, so new changes aren't uploading.	Tu almacenamiento de iCloud está lleno, así que los cambios nuevos no se están subiendo.
+Offline. Changes will sync when you're back online.	Sin conexión. Los cambios se sincronizarán cuando vuelvas a estar en línea.
+Sync hit a problem and will retry: %@	La sincronización tuvo un problema y lo volverá a intentar: %@
+Checking iCloud…	Revisando iCloud…
+Off — recipes are saved on this device only.	Desactivada: las recetas se guardan solo en este dispositivo.
+Off — sign in to iCloud in the Settings app to sync. Your recipes are still saved on this device.	Desactivada: inicia sesión en iCloud en la app Configuración para sincronizar. Tus recetas siguen guardadas en este dispositivo.
+Not available — iCloud is restricted on this device. Your recipes are saved on this device.	No disponible: iCloud está restringido en este dispositivo. Tus recetas se guardan en este dispositivo.
+Paused — iCloud is temporarily unavailable. It will resume on its own.	En pausa: iCloud no está disponible por el momento. Se reanudará sola.
+Syncing…	Sincronizando…
+On — last synced %@.	Activada: última sincronización %@.
+Search or enter a URL	Busca o escribe una URL
+Go	Ir
+Copy Link and Import	Copiar enlace e importar
+Find a Recipe	Buscar una receta
+Back	Atrás
+Forward	Adelante
+Import This Recipe	Importar esta receta
+Couldn't read that page.	No se pudo leer esa página.
+Open a specific post first, then tap Import.	Primero abre una publicación específica y luego toca Importar.
+Couldn't read this post. Scroll until the post is showing (sign in to X if it asks), then try again, or share the post text instead.	No se pudo leer esta publicación. Desplázate hasta que se vea (inicia sesión en X si te lo pide) y vuelve a intentarlo, o comparte el texto de la publicación.
+Timers also show on Lock Screen / Dynamic Island.	Los temporizadores también aparecen en la pantalla bloqueada y en la Dynamic Island.
+Started	Iniciado
+Timer started	Temporizador iniciado
+Start %@ timer	Iniciar temporizador de %@
+Step %lld of %lld	Paso %lld de %lld
+Next: %@	Siguiente: %@
+Step reference image	Imagen de referencia del paso
+This step	Este paso
+No ingredients tagged for this step.	No hay ingredientes marcados para este paso.
+Prev	Ant.
+Previous	Anterior
+For this step	Para este paso
+Step %lld	Paso %lld
+No Cook Plan Running	No hay un plan de cocina en curso
+Cooking Together	Cocinando juntos
+Minimize	Minimizar
+Finish	Terminar
+Stop	Detener
+Stop the cook plan?	¿Detener el plan de cocina?
+Stop Plan	Detener plan
+Keep Cooking	Seguir cocinando
+Timers this plan started will be cancelled.	Se cancelarán los temporizadores que inició este plan.
+Full timeline	Línea de tiempo completa
+In progress	En curso
+Marks this step done or not done	Marca este paso como hecho o no hecho
+Serve time — enjoy!	Hora de servir: ¡buen provecho!
+Start cooking at %@	Empieza a cocinar: %@
+in %@	en %@
+Serve at %@	Servir: %@
+%@ to go	Faltan %@
+That's the whole plan. Tap Finish when you've served.	Ese es todo el plan. Toca Terminar cuando hayas servido.
+Every step is ticked off. Nice work!	Todos los pasos están marcados. ¡Buen trabajo!
+Finish Cooking	Terminar de cocinar
+Serve time was too soon, so the plan was moved later to start now.	La hora de servir era demasiado pronto, así que el plan se movió más tarde para empezar ahora.
+NOW	AHORA
+%@ left	Quedan %@
+NEXT · in %@	SIGUIENTE · en %@
+%@, step %lld	%@, paso %lld
+Next %@	Siguiente: %@
+Cook plan, serve %@	Plan de cocina, servir: %@
+%@: step %lld	%@: paso %lld
+Next %@: %@	Siguiente, %@: %@
+Cook plan · serve %@	Plan de cocina · servir: %@
+Time to start %@	Hora de empezar: %@
+Next up: %@	Lo que sigue: %@
+Step %lld of %lld: %@	Paso %lld de %lld: %@
+%@ — step %lld done	%@: paso %lld terminado
+Time to serve	Hora de servir
+You planned to serve now.	Planeaste servir ahora.
+Share as PDF	Compartir como PDF
+Share as Image	Compartir como imagen
+Print	Imprimir
+Share Plan	Compartir plan
+Couldn't share the plan	No se pudo compartir el plan
+There's nothing in this plan to share yet.	Aún no hay nada en este plan para compartir.
+Cleaver Kitchen couldn't create the file. Please try again.	Cleaver Kitchen no pudo crear el archivo. Inténtalo de nuevo.
+COOK TOGETHER PLAN	PLAN DE COCINAR JUNTOS
+Make ahead	Preparar con anticipación
+Start cooking	Empieza a cocinar
+Serve	Servir
+Cooking time	Tiempo de cocina
+Dishes	Platos
+%@ – %@	%@ – %@
+TIMELINE	LÍNEA DE TIEMPO
+%@ · timeline continued	%@ · continuación de la línea de tiempo
+Hands-on	Con las manos
+Hands-free	Sin las manos
+Page %lld of %lld	Página %lld de %lld
+%@ the day before	%@ del día anterior
+<1 min	<1 min
+%lld hr	%lld h
+%lld hr %lld min	%lld h %lld min
+Active, hands-on	Activo, con las manos
+Passive, hands-free	Pasivo, sin las manos
+Step %lld/%lld	Paso %lld/%lld
+Has a timer	Tiene temporizador
+By time	Por hora
+By dish	Por plato
+Grouping	Agrupación
+Timeline	Línea de tiempo
+Cook Timeline	Línea de tiempo de cocina
+Start Cook Plan	Iniciar plan de cocina
+A cook plan is already running.	Ya hay un plan de cocina en curso.
+Replace It	Reemplazarlo
+Its timers will be stopped.	Sus temporizadores se detendrán.
+Make ahead: start %@	Con anticipación: empieza %@
+Serve time	Hora de servir
+That's earlier than possible. Earliest serve time is %@; starting now will shift the plan later.	Eso es antes de lo posible. La hora de servir más temprana es %@; si empiezas ahora, el plan se moverá más tarde.
+Two dishes end with a hands-on step, so one finishes about %@ before the other.	Dos platos terminan con un paso con las manos, así que uno termina unos %@ antes que el otro.
+Free plans cook up to %lld dishes at once. We selected the first %lld of your recipes.	Los planes gratis cocinan hasta %lld platos a la vez. Seleccionamos las primeras %lld de tus recetas.
+Cook 3 or more with Cleaver Kitchen Pro	Cocina 3 o más con Cleaver Kitchen Pro
+No recipes to choose from yet.	Aún no hay recetas para elegir.
+Pick 2 or more recipes	Elige 2 o más recetas
+Pick 2 recipes	Elige 2 recetas
+Cleaver Kitchen works backward from your serve time and tells you when to start each step.	Cleaver Kitchen trabaja hacia atrás desde tu hora de servir y te dice cuándo empezar cada paso.
+Sample dishes are free to cook together, however many you pick.	Los platos de muestra se pueden cocinar juntos gratis, sin importar cuántos elijas.
+Free plans include up to %lld dishes. Cook 3 or more with Cleaver Kitchen Pro.	Los planes gratis incluyen hasta %lld platos. Cocina 3 o más con Cleaver Kitchen Pro.
+Serve at	Hora de servir
+Cooking takes about	La cocina toma unos
+Suggested serve time: %@	Hora de servir sugerida: %@
+Select at least 2 recipes	Selecciona al menos 2 recetas
+Cook 3 or more dishes at once with Cleaver Kitchen Pro	Cocina 3 o más platos a la vez con Cleaver Kitchen Pro
+See Cleaver Kitchen Pro	Ver Cleaver Kitchen Pro
+Not Now	Ahora no
+Free plans include up to %lld dishes. Upgrade to plan as many as you like.	Los planes gratis incluyen hasta %lld platos. Mejora tu plan para planear todos los que quieras.
+~%@ + make ahead	~%@ + con anticipación
+~%@	~%@
+Plan your own Thanksgiving	Planea tu propio Día de Acción de Gracias
+Ready for the real one?	¿Listo para el de verdad?
+You’ve practiced the Thanksgiving dinner. Bring in your family’s recipes and Cleaver Kitchen will time the whole menu the same way. Pro unlocks unlimited recipes and Cook Together for 3 or more dishes.	Ya practicaste la cena de Acción de Gracias. Trae las recetas de tu familia y Cleaver Kitchen organizará los tiempos de todo el menú de la misma manera. Pro desbloquea recetas ilimitadas y Cocinar juntos para 3 o más platos.
+You’ve practiced the Thanksgiving dinner. Add your own recipes and Cleaver Kitchen will plan them together the same way.	Ya practicaste la cena de Acción de Gracias. Agrega tus propias recetas y Cleaver Kitchen las planeará juntas de la misma manera.
+Add your own recipes and Cleaver Kitchen will plan them together the same way, from a link, pasted text or a photo.	Agrega tus propias recetas desde un enlace, texto pegado o una foto, y Cleaver Kitchen las planeará juntas de la misma manera.
+Plan My Thanksgiving	Planear mi Acción de Gracias
+Add your recipes	Agrega tus recetas
+System	Sistema
+Light	Claro
+Dark	Oscuro
+Meal planned	Comida planeada
+Plan…	Planear…
+Removed recipe	Receta eliminada
+Repeat	Repetir
+Repeat this week	Repetir esta semana
+Day	Día
+Added to today	Se agregó a hoy
+Already planned for today	Ya está planeada para hoy
+Added to %@	Se agregó al %@
+Already planned for %@	Ya está planeada para el %@
+No Recipes Yet	Aún no hay recetas
+You can still add your own meal, like Pizza or Taco Tuesday, without picking a recipe. Import a recipe from the Library tab when you want one.	Aún puedes agregar tu propia comida, como pizza o martes de tacos, sin elegir una receta. Importa una receta desde la pestaña Biblioteca cuando quieras una.
+Suggest a Meal Plan	Sugerir un plan de comidas
+Add at least two recipes to cook them together.	Agrega al menos dos recetas para cocinarlas juntas.
+Add All to Shopping List	Agregar todo a la lista de compras
+Clear Plan	Borrar plan
+Copy to Another Day	Copiar a otro día
+Suggest a %@	Sugerir: %@
+Add to %@	Agregar a %@
+No %@ added yet	Aún no hay %@
+Copied to %@	Se copió al %@
+Copy to	Copiar a
+Remove %@ from this day	Quitar %@ de este día
+Month	Mes
+Week	Semana
+Add Recipes	Agregar recetas
+Dismiss	Descartar
+Today's Plan	Plan de hoy
+Calendar View	Vista de calendario
+Today	Hoy
+Upcoming	Próximos días
+Nothing planned for the next 7 days. Tap a day, or use Plan This Week.	No hay nada planeado para los próximos 7 días. Toca un día o usa Planear esta semana.
+Plan This Week	Planear esta semana
+Plan This Week?	¿Planear esta semana?
+Suggests a main dish, plus a side when you have sides, for each day left this week that doesn't have a main. Recipes aren't repeated unless you're short on recipes. Days you've already planned aren't changed, and you can swap or remove anything afterward.	Sugiere un plato fuerte, más una guarnición si tienes guarniciones, para cada día que queda esta semana sin plato fuerte. Las recetas no se repiten a menos que te falten recetas. Los días que ya planeaste no cambian y después puedes cambiar o quitar lo que quieras.
+No main dishes to suggest	No hay platos fuertes para sugerir
+Add This Week to Shopping List	Agregar esta semana a la lista de compras
+Nothing planned this week yet	Aún no hay nada planeado esta semana
+Added this week's meals to Shopping List	Se agregaron las comidas de esta semana a la lista de compras
+View Day	Ver día
+Nothing planned	Nada planeado
+Tap to add a recipe, or your own meal like Pizza or Taco Tuesday	Toca para agregar una receta o tu propia comida, como pizza o martes de tacos
+Previous Month	Mes anterior
+Next Month	Mes siguiente
+Previous Week	Semana anterior
+Next Week	Semana siguiente
+Add your own	Agregar uno propio
+Custom	Personalizado
+Note (optional)	Nota (opcional)
+Meal slot	Tiempo de comida
+Add something you're eating that doesn't need a recipe — pizza night, leftovers, eating out.	Agrega algo que van a comer que no necesita receta: noche de pizza, sobras, comer fuera.
+Suggestions	Sugerencias
+Linked recipe	Receta vinculada
+Unlink	Desvincular
+Link a recipe	Vincular una receta
+Optional. Linking a recipe lets you open it and add its ingredients to the shopping list later.	Opcional. Al vincular una receta podrás abrirla y agregar sus ingredientes a la lista de compras después.
+Edit Meal	Editar comida
+Pizza	Pizza
+Taco Tuesday	Martes de tacos
+Eat out	Comer fuera
+Leftovers	Sobras
+Takeout	Comida para llevar
+Move to Another Day	Mover a otro día
+Move to	Mover a
+Move	Mover
+Remove from this day?	¿Quitar de este día?
+Remove “%@” from this day's plan?	¿Quitar “%@” del plan de este día?
+Custom meals aren't added to the shopping list	Las comidas personalizadas no se agregan a la lista de compras
+Pizza, Taco Tuesday, eat out, leftovers — no recipe needed.	Pizza, martes de tacos, comer fuera, sobras: no hace falta una receta.
+Edit	Editar
+Couldn't load subscription options: %@	No se pudieron cargar las opciones de suscripción: %@
+Waiting for approval. Pro unlocks as soon as the purchase is approved.	Esperando aprobación. Pro se desbloquea en cuanto se apruebe la compra.
+Purchase failed: %@	La compra falló: %@
+Couldn’t reach the App Store to restore purchases. Check your connection and try again.	No se pudo conectar con el App Store para restaurar las compras. Revisa tu conexión y vuelve a intentarlo.
+No purchases found to restore	No se encontraron compras para restaurar
+What's for Dinner	Qué hay de cenar
+Add Grocery Item	Agregar artículo
+Read Shopping List	Leer lista de compras
+Remove Grocery Item	Quitar artículo
+Grocery Item	Artículo de despensa
+%@	%@
+Adds a grocery item to your Cleaver Kitchen shopping list.	Agrega un artículo a tu lista de compras de Cleaver Kitchen.
+Item	Artículo
+Added %@ to your shopping list.	Se agregó %@ a tu lista de compras.
+%@ is already on your list.	%@ ya está en tu lista.
+Checks a grocery item off your Cleaver Kitchen shopping list.	Marca un artículo en tu lista de compras de Cleaver Kitchen.
+Recipe	Receta
+Adds one or more items to your Cleaver Kitchen shopping list. Say several at once, like “milk and eggs”.	Agrega uno o más artículos a tu lista de compras de Cleaver Kitchen. Puedes decir varios a la vez, como “leche y huevos”.
+What would you like to add?	¿Qué quieres agregar?
+Quantity	Cantidad
+Add ${quantity} ${item} to the shopping list	Agregar ${quantity} ${item} a la lista de compras
+%@ was already on your list.	%@ ya estaba en tu lista.
+%@ were already on your list.	%@ ya estaban en tu lista.
+What's on My Shopping List	Qué hay en mi lista de compras
+Reads the items still to buy on your Cleaver Kitchen shopping list.	Lee los artículos que faltan por comprar en tu lista de compras de Cleaver Kitchen.
+Checks items off your Cleaver Kitchen shopping list. Say several at once, like “milk and eggs”.	Marca artículos en tu lista de compras de Cleaver Kitchen. Puedes decir varios a la vez, como “leche y huevos”.
+What would you like to remove?	¿Qué quieres quitar?
+Removed %@ from your shopping list.	Se quitó %@ de tu lista de compras.
+I couldn't find %@ on your list.	No encontré %@ en tu lista.
+I didn't catch what to remove.	No entendí qué quitar.
+Your shopping list is empty.	Tu lista de compras está vacía.
+%lld more	%lld más
+%@ are already on your list.	%@ ya están en tu lista.
+Opens Cleaver Kitchen and starts Cooking Mode for a recipe.	Abre Cleaver Kitchen e inicia el Modo cocina para una receta.
+Tells you what's planned to eat today in Cleaver Kitchen.	Te dice qué hay planeado para comer hoy en Cleaver Kitchen.
+Nothing's planned for today yet.	Aún no hay nada planeado para hoy.
+Today you're having %@.	Hoy vas a comer %@.
+Appetizer	Entrada
+Soup	Sopa
+Salad	Ensalada
+Main	Plato fuerte
+Side	Guarnición
+Dessert	Postre
+Other	Otros
+Active	Activo
+Passive	Pasivo
+Produce	Frutas y verduras
+Bakery	Panadería
+Meat & Seafood	Carnes y mariscos
+Deli	Salchichonería
+Dairy	Lácteos
+Frozen	Congelados
+Pantry	Despensa
+Baking	Repostería
+Spices	Especias
+Condiments	Condimentos
+International	Internacional
+Snacks	Botanas
+Beverages	Bebidas
+Household	Hogar
+Sample Dinner	Cena de muestra
+Thanksgiving Dinner	Cena de Acción de Gracias
++%lld more	+%lld más
+Roast Chicken	Pollo asado
+Cleaver Kitchen Timer	Temporizador de Cleaver Kitchen
+Nothing planned yet	Aún no hay nada planeado
+Cleaver Kitchen	Cleaver Kitchen
+Shows your active timer, or today's meal plan.	Muestra tu temporizador activo o el plan de comidas de hoy.
+Photo included	Foto incluida
+If Cleaver Kitchen doesn't open by itself, open it and the recipe will be waiting to import.	Si Cleaver Kitchen no se abre sola, ábrela y la receta estará esperando para importarse.
+Couldn't find a link or recipe text to import.	No se encontró un enlace ni texto de receta para importar.
+Import this recipe text into Cleaver Kitchen?	¿Importar este texto de receta a Cleaver Kitchen?
+Import this X post into Cleaver Kitchen?	¿Importar esta publicación de X a Cleaver Kitchen?
+Import this recipe into Cleaver Kitchen?	¿Importar esta receta a Cleaver Kitchen?
+marinate	marinado
+rise	levado
+freeze	congelación
+soak	remojo
+chill	refrigeración
+rest	reposo
+Plus overnight %@ (make ahead)	Más %@ toda la noche (con anticipación)
+Plus %@ %@ (make ahead)	Más %1$@ de %2$@ (con anticipación)
+Untitled recipe	Receta sin título
+Make %@	Preparar %@
+Timer Done: %@	Temporizador terminado: %@
+Your %@ timer is up.	Tu temporizador de %@ terminó.
+Stop All	Detener todos
+Opens the Timers tab	Abre la pestaña Temporizadores
+Show Fewer	Mostrar menos
+Share	Compartir
+Shared from Cleaver Kitchen	Compartido desde Cleaver Kitchen
+%@, auto tag	%@, etiqueta automática
+%lld Tags	%lld etiquetas
+Add a Tag	Agregar una etiqueta
+Add tag %@	Agregar la etiqueta %@
+Air Fryer	Freidora de aire
+Auto Tags	Etiquetas automáticas
+Beef	Res
+Bread	Pan
+Breakfast	Desayuno
+Cajun & Creole	Cajún y criolla
+Chicken	Pollo
+Chinese	China
+Choose which recipes have this tag	Elige qué recetas tienen esta etiqueta
+Clear	Borrar
+Clear Tag Filter	Quitar el filtro de etiquetas
+Cleaver adds these from the recipe’s title, ingredients, steps and times. Hide any that don’t fit, or keep one as your own tag.	Cleaver las agrega a partir del título, los ingredientes, los pasos y los tiempos de la receta. Oculta las que no correspondan o conserva una como tu propia etiqueta.
+Cleaver looks at each recipe’s title, ingredients, steps and times. A recipe is Quick at 30 minutes or less, and Vegetarian or Vegan only when every ingredient is. To fix a tag on one recipe, open it and tap the tag.	Cleaver revisa el título, los ingredientes, los pasos y los tiempos de cada receta. Una receta es Rápida si toma 30 minutos o menos, y Vegetariana o Vegana solo cuando todos sus ingredientes lo son. Para corregir una etiqueta en una receta, ábrela y toca la etiqueta.
+Cleaver tags recipes by meal, cuisine, main protein, diet, cooking time and method. They’re marked with a sparkle and never replace your own tags.	Cleaver etiqueta las recetas por comida, cocina, proteína principal, dieta, tiempo y método de cocción. Llevan un destello y nunca reemplazan tus propias etiquetas.
+Cuisine	Cocina
+Delete Tag	Eliminar etiqueta
+Delete Tag?	¿Eliminar la etiqueta?
+Diet	Dieta
+Drink	Bebida
+Edit Tags	Editar etiquetas
+Edit Tags…	Editar etiquetas…
+Filter by tag:	Filtrar por etiqueta:
+Filters the Library by this tag	Filtra la biblioteca por esta etiqueta
+Find a tag	Buscar una etiqueta
+French	Francesa
+Grill	Parrilla
+Hide %@	Ocultar %@
+Hide on This Recipe	Ocultar en esta receta
+Holiday	Días festivos
+Indian	India
+Instant Pot	Instant Pot
+Italian	Italiana
+Japanese	Japonesa
+Keep	Conservar
+Keep %@ as my tag	Conservar %@ como mi etiqueta
+Keep as My Tag	Conservar como mi etiqueta
+Korean	Coreana
+Lamb	Cordero
+Main Protein	Proteína principal
+Manage Tags	Administrar etiquetas
+Meal	Comida
+Mediterranean	Mediterránea
+Method	Método
+Mexican	Mexicana
+Middle Eastern	Medio Oriente
+My Tags	Mis etiquetas
+New Tag	Nueva etiqueta
+New tag, e.g. Date Night	Nueva etiqueta, p. ej. Cita romántica
+Next, pick the recipes that get this tag.	Luego elige las recetas que llevan esta etiqueta.
+No tags match “%@”.	Ninguna etiqueta coincide con “%@”.
+No tags yet.	Todavía no hay etiquetas.
+No tags yet. Add your own, like “Weeknight” or “Grandma’s”.	Todavía no hay etiquetas. Agrega las tuyas, como “Entre semana” o “De la abuela”.
+Occasion	Ocasión
+On This Recipe	En esta receta
+One Pot	Una sola olla
+Pork	Cerdo
+Quick	Rápida
+Removes “%@” from every recipe that has it. The recipes themselves aren’t changed.	Quita “%@” de todas las recetas que la tienen. Las recetas en sí no cambian.
+Rename Tag	Cambiar nombre de la etiqueta
+Renames “%@” on every recipe that has it. If you already have a tag with the new name, the two are combined.	Cambia el nombre de “%@” en todas las recetas que la tienen. Si ya tienes una etiqueta con el nuevo nombre, las dos se combinan.
+Seafood	Pescados y mariscos
+Sheet Pan	En charola
+Show	Mostrar
+Show %@	Mostrar %@
+Show Auto Tags	Mostrar etiquetas automáticas
+Show Hidden Auto Tags Again	Volver a mostrar las etiquetas automáticas ocultas
+Show Them	Mostrarlas
+Show hidden auto tags?	¿Mostrar las etiquetas automáticas ocultas?
+Showing recipes that have every selected tag.	Se muestran las recetas que tienen todas las etiquetas seleccionadas.
+Shows every tag	Muestra todas las etiquetas
+Shows options for this auto tag	Muestra opciones para esta etiqueta automática
+Slow Cooker	Olla de cocción lenta
+Snack	Botana
+Tag name	Nombre de la etiqueta
+Tags with a sparkle are added automatically. Tap one to keep or hide it.	Las etiquetas con un destello se agregan automáticamente. Toca una para conservarla u ocultarla.
+Tap a tag to choose its recipes. Swipe left to rename or delete it.	Toca una etiqueta para elegir sus recetas. Desliza a la izquierda para cambiarle el nombre o eliminarla.
+Thai	Tailandesa
+Time	Tiempo
+Turkey	Pavo
+Vegan	Vegana
+Vegetarian	Vegetariana
+Vietnamese	Vietnamita
+What Gets Tagged Automatically	Qué se etiqueta automáticamente
+You haven’t made any tags yet. Tap + to make one, then pick the recipes that get it.	Todavía no has creado etiquetas. Toca + para crear una y luego elige las recetas que la llevan.
+Your Other Tags	Tus otras etiquetas

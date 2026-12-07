@@ -1,0 +1,96 @@
+{
+  "sourceLanguage" : "en",
+  "strings" : {
+    "Cancel" : {
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Cancelar"
+          }
+        }
+      }
+    },
+    "Cleaver Kitchen" : {
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Cleaver Kitchen"
+          }
+        }
+      }
+    },
+    "Couldn't find a link or recipe text to import." : {
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "No se encontró un enlace ni texto de receta para importar."
+          }
+        }
+      }
+    },
+    "If Cleaver Kitchen doesn't open by itself, open it and the recipe will be waiting to import." : {
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Si Cleaver Kitchen no se abre sola, ábrela y la receta estará esperando para importarse."
+          }
+        }
+      }
+    },
+    "Import this recipe into Cleaver Kitchen?" : {
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "¿Importar esta receta a Cleaver Kitchen?"
+          }
+        }
+      }
+    },
+    "Import this recipe text into Cleaver Kitchen?" : {
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "¿Importar este texto de receta a Cleaver Kitchen?"
+          }
+        }
+      }
+    },
+    "Import this X post into Cleaver Kitchen?" : {
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "¿Importar esta publicación de X a Cleaver Kitchen?"
+          }
+        }
+      }
+    },
+    "Photo included" : {
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Foto incluida"
+          }
+        }
+      }
+    },
+    "Save" : {
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Guardar"
+          }
+        }
+      }
+    }
+  },
+  "version" : "1.0"
+}
